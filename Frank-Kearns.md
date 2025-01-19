@@ -1,4 +1,5 @@
-![image](https://github.com/user-attachments/assets/b3ee6281-4046-4c38-a58a-ebcf6d2e32d7)
+
+![image](https://github.com/user-attachments/assets/72efe941-8eb1-4e27-8ab7-c099f41721a2)
 
 Pilot.
 
