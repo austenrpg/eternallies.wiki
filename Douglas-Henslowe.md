@@ -6,4 +6,6 @@ For the period between March 1933 and February 1934, he wrote letters from [23 O
 
 A search of newspaper articles related to Henslowe revealed some society columns from 50 years ago, discussing the lavish parties organized by his family, but nothing about Douglas.
 
+A search of police records revealed Henslowe has no criminal record.
+
 He wrote [letters](Henslowe%20Letters) to Walter, referencing strange occurrences.
