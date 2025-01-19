@@ -6,7 +6,6 @@ Welcome to the eternallies wiki!
 
 [Items](Items)
 
-
-
+---
 
 [Session Logs](Session%20Logs)
