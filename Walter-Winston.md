@@ -10,11 +10,4 @@ His wife died from alcoholism in 1932. Walter became paranoid, a shadow of himse
 
 Walter died July 1933.
 
-[Janet Winston-Rogers](Janet%20Winston%20Rogers) searched his possessions. Of particular note were these [letters](https://github.com/user-attachments/files/18469136/Prop.-.Henslowe.s.Letters.pdf) from [Douglas Henslowe](Douglas%20Henslowe):
-
-
-
-
-
-
-aa
+[Janet Winston-Rogers](Janet%20Winston%20Rogers) searched his possessions. Of particular note were [letters](https://github.com/user-attachments/files/18469136/Prop.-.Henslowe.s.Letters.pdf) from [Douglas Henslowe](Douglas%20Henslowe).
