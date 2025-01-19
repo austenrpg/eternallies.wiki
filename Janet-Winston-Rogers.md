@@ -1,5 +1,4 @@
 
-![image](https://github.com/user-attachments/assets/61322b6c-4618-435a-b232-8d51122141ca)
-
+![image](https://github.com/user-attachments/assets/39ecf995-edb4-4dcb-a9ea-e2e2167a668c)
 
 Janet Winston-Rogers is the daughter of [Walter Winston](Walter%20Winston).
