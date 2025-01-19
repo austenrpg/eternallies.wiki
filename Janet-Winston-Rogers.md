@@ -1,1 +1,1 @@
-Janet Winston-Rogers is the daughter of 
+Janet Winston-Rogers is the daughter of [Walter Winston](Walter%20Winston).
