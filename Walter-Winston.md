@@ -1,4 +1,4 @@
-Pharmaceutical magnate. Father of [Janet Winston-Rogers](Janet%20Winston%20Rogers).
+Pharmaceutical magnate. Father of [Janet Winston-Rogers](Janet%20Winston%20Rogers). Lived at [High Branch Manor](High%20Branch%20Manor).
 
 He created his business after the war and it grew quickly to an enormous size.
 
