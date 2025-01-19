@@ -2,7 +2,7 @@ An associate of [Walter Winston](Walter%20Winston).
 
 He lives at [513 West Henry Street](513%20Henry%20Street), Savannah GA.
 
-FOr the period between March 1933 and Februaqry 1934, he wrote letters from [23 Old Hope Road](23%20Old%20Hope%20Road), Savannah, GA.
+For the period between March 1933 and February 1934, he wrote letters from [23 Old Hope Road](23%20Old%20Hope%20Road), Savannah, GA.
 
 A search of newspaper articles related to Henslowe revealed some society columns from 50 years ago, discussing the lavish parties organized by his family, but nothing about Douglas.
 
