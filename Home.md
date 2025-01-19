@@ -8,4 +8,8 @@ Welcome to the eternallies wiki!
 
 ---
 
+[Leads](Leads)
+
+---
+
 [Session Logs](Session%20Logs)
