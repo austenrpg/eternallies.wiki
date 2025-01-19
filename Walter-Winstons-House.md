@@ -1,1 +1,0 @@
-Walter Winston's old house in Savannah, GA.
