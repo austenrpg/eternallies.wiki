@@ -46,6 +46,6 @@ Sounding worn out and exasperated, Henslowe states he thinks he will never be ab
 
 Henslowe questions why Walter never responds and asks if he is making all of this up himself? He now requests just to know that "we are at least at peace".
 
-## Twelfth Letter - December 1934
+### Twelfth Letter - December 1934
 
 Henslowe wonders if Walter even remembers the events of AUgust 1934. "Did they die for nothing?" he asks. He begs walter to get in touch.
