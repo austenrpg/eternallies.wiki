@@ -1,4 +1,4 @@
-[Janet Winston-Rogers](Janet%20Winston-Rogers) summoned the investigators to a meeting at this private airfield on 31st October 1934. There, she briefed them about her proposal. They all accepted.
+[Janet Winston-Rogers](Janet%20Winston%E2Rogers) summoned the investigators to a meeting at this private airfield on 31st October 1934. There, she briefed them about her proposal. They all accepted.
 
 Each investigator received a bespoke invitation ltter. A sample is shown below.
 
