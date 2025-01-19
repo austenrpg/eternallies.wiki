@@ -1,3 +1,5 @@
 [Janet Winston-Rogers](Janet%20Winston-Rogers) summoned the investigators to a meeting at this private airfield on 31st October 1934. There, she briefed them about her proposal. They all accepted.
 
-Each investigator received a bespoke invitation ltter. A sample is shown below.https://cdn.discordapp.com/attachments/1320490891026104333/1328081976418107553/Letter_of_Inquiry_-_William_Doherty.pdf?ex=678df9f9&is=678ca879&hm=cc9ed10eff4eb6389ff3f7fc3515a1c0e4c6a43cbf11d4544eb12da924c3634e&
+Each investigator received a bespoke invitation ltter. A sample is shown below.
+
+[Letter of Inquiry - William Doherty-1.pdf](https://github.com/user-attachments/files/18468950/Letter.of.Inquiry.-.William.Doherty-1.pdf)
