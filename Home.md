@@ -1,10 +1,10 @@
 Welcome to the eternallies wiki!
 
-[Locations](locations)
+[Locations](Locations)
 
-[People](people)
+[People](People)
 
-[Items](items)
+[Items](Items)
 
 
 [Session Logs](Session%20Logs)
