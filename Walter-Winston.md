@@ -1,0 +1,1 @@
+Pharmaceutical magnate. Father of [Janet Winston-Rogers](Janet%20Winston%20Rogers).
