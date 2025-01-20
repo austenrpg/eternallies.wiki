@@ -1,6 +1,6 @@
 An associate of [Walter Winston](Walter%20Winston).
 
-He lives at [513 West Henry Street](513%20Henry%20Street), Savannah GA.
+He currently is a patient at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium).
 
 For the period between March 1933 and February 1934, he wrote letters from [23 Old Hope Road](23%20Old%20Hope%20Road), Savannah, GA.
 
