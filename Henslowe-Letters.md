@@ -1,6 +1,6 @@
 A number of [letters](https://github.com/user-attachments/files/18469136/Prop.-.Henslowe.s.Letters.pdf) from [Douglas Henslowe](Douglas%20Henslowe) to [Walter Winston](Walter%Winston) were discovered by [Janet Winston-Rogers](Janet%Winston%Rogers) after Walter's death.
 
-Except where noted below, all the letters were addressed from [513 West Henry Street](513%20Henry%20Street), Savannah, GA.
+Except where noted below, all the letters were addressed from the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium).
 
 ### First Letter - January 1925
 
