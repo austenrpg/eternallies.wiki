@@ -1,4 +1,4 @@
-Welcome to the eternallies wiki!
+Welcome to the Eternal Lies wiki!
 
 [Locations](Locations)
 
