@@ -1,3 +1,12 @@
+Present:
+
+[Det. Mikhail V. Kovalchuk](Mikhail)
+[Nolan Walsh](Nolan)
+[Michael Drake](Michael)
+[Robert Scott](Robert)
+[Ralph Haas](Ralph)
+[William Doherty](William)
+
 Recap by: Sam (draft)
 31/10/1934
 NY. 5 cars stop. We all get off the cars. Gate closes.Nolan sees Mr.Frank Kearns. Looks like a regular hangar. Old plane. One of the corners is like a lounge. Bookcases. Couch, arm chairs. lady: JANET WINSTON ROGERS.When she sees Maikl, Robert: she knows them. 
