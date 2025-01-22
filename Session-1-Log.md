@@ -1,11 +1,11 @@
 Present:
 
-[Det. Mikhail V. Kovalchuk](Mikhail)
-[Nolan Walsh](Nolan)
-[Michael Drake](Michael)
-[Robert Scott](Robert)
-[Ralph Haas](Ralph)
-[William Doherty](William)
+* [Det. Mikhail V. Kovalchuk](Mikhail)
+* [Nolan Walsh](Nolan)
+* [Michael Drake](Michael)
+* [Robert Scott](Robert)
+* [Ralph Haas](Ralph)
+* [William Doherty](William)
 
 Recap by: Sam (draft)
 31/10/1934
