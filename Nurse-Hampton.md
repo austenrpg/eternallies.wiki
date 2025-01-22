@@ -1,0 +1,1 @@
+An employee at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium).
