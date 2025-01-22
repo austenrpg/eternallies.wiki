@@ -8,3 +8,6 @@ This facility was the residence of [Douglas Henslowe](Douglas%20Henslowe) since 
 
 The investigators visited the sanitorium for the first time on 3 November 1934. They speak to [Nurse Hampton](Nurse%20Hampton) on the front desk and enquire if [Douglas Henslowe](Douglas%20Henslowe) is there - he is. 
 
+Overhearing this, the team are approached by [Doctor Keaton](Doctor%20Keaton), who asks who the are, accepting the answer of "friends from up North" following up on correspondence they obtained from [Walter Winston](Walter%20Winston). This sparks the doctor's interest, who believed [Winston](Walter%20Winston) may have been part of [Henslowe](Douglas%20Henslowe)'s delusions. The investigators ask to see [Henslowe](Douglas%20Henslowe) - the doctor says this is possible.
+
+[Henslowe](Douglas%20Henslowe) has been treated there for many years. He has delusional memories - but he experiences a shared delusion with another patient, [Edgar Job](Edgar%20Job). [Keaton](Doctor%20Keaton) is treated them together.
