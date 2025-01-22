@@ -13,3 +13,7 @@ Overhearing this, the team are approached by [Doctor Keaton](Doctor%20Keaton), w
 [Henslowe](Douglas%20Henslowe) has been treated there for many years. He has delusional memories - but he experiences a shared delusion with another patient, [Edgar Job](Edgar%20Job). [Keaton](Doctor%20Keaton) is treating them together.
 
 The investigators inform the doctor of [Walter Winston](Walter%20Winston)'s death and claim to be following up with [Henslowe](Douglas%20Henslowe) on behalf of the family, after [Janet](Janet%Winston%20Rogers) found the letters from him.
+
+The investigators sign waivers and are taken to see [Henslowe](Douglas%20Henslowe).
+
+[Douglas Henslowe](Douglas%20Henslowe) was self-admitted around 10 years ago. His family was locally notable and had money - it was not uncommon for the wealthy to have a sabbatical in the sanitorium, but their issues were generally less severe than Henslowe. Henslowe did leave briefly a few years ago to the [Henslowe Estate](Henslowe%20Estate), but was unsuccessful at integrating into society and returned after a few months.
