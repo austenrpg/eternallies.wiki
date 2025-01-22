@@ -12,4 +12,8 @@ Welcome to the eternallies wiki!
 
 ---
 
+[Investigators](Investigators)
+
+---
+
 [Session Logs](Session%20Logs)
