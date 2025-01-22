@@ -32,19 +32,19 @@ Henslowe has submitted and is undertaking the prescribed care his doctors want. 
 
 Henslowe appears to have reached a point where his "troubled mind" is clear, at least while awake - he says his "dreams still haunt me". He is calm. He wishes Walter is at peace and urges him to write.
 
-This letter was addressed from 23 Old Hope Road, Savannah, GA.
+This letter was addressed from the [family estate](Henslowe%20Estate).
 
 ### Eighth Letter - May 1933
 
 Henslowe wishes to "close a chapter of our story together". While he cannot forget the events of 1924, he was come to terms with it and moved on. He apologies for contacting Walter and tells him he will not write again.
 
-This letter was addressed from 23 Old Hope Road, Savannah, GA.
+This letter was addressed from the [family estate](Henslowe%20Estate).
 
 ### Ninth Letter - August 1933
 
 Henslowe apologizes for writing, given his previous promise not to. He has compiled a journal containing "everything I remember" and has hidden it away. He tells Walter he will tell him where it is hidden if he asks.
 
-This letter was addressed from 23 Old Hope Road, Savannah, GA.
+This letter was addressed from the [family estate](Henslowe%20Estate).
 
 ### Tenth Letter - February 1934
 
