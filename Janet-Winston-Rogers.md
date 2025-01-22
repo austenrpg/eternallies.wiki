@@ -4,3 +4,7 @@
 Janet Winston-Rogers is the daughter of [Walter Winston](Walter%20Winston).
 
 She was married to [Horatio Rogers](Horatio%20Rogers). He died in an automobile accident in February 1933.
+
+### Investigation
+
+On November 2 1934, [Mikhail](Mikhail) asked law enforcement associates to look into Janet's background, suspicious of the sudden deaths of first her husband then her father.
