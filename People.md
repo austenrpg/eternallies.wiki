@@ -2,7 +2,7 @@
 | ----------- | ----------- | ----------- |
 | [Hampton, Nurse](Nurse%20Hampton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Jenkins, Arthur](Arthur%20Jenkins) | Butler to Walter Winston | USA |
-| [Job, Edger](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
+| [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Kearns, Frank](Frank%20Kearns) | Pilot to the Winston family | USA |
 | [Keaton, Doctor](Doctor%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Winston, Walter](Walter%20Winston) | Pharma magnate | USA |
