@@ -3,7 +3,7 @@
 | [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Hampton, Nurse](Nurse%20Hampton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Henslowe, Douglas](Douglas%20Henslowe) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
-| [Hickering, Frank](Frank%20Hickering) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | USA |
+| [Hickering, John](John%20Hickering) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | USA |
 | [Jenkins, Arthur](Arthur%20Jenkins) | Butler to Walter Winston | USA |
 | [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Kearns, Frank](Frank%20Kearns) | Pilot to the Winston family | USA |
