@@ -16,4 +16,6 @@ The investigators inform the doctor of [Walter Winston](Walter%20Winston)'s deat
 
 The investigators sign waivers and are taken to see [Henslowe](Douglas%20Henslowe).
 
+The walls of the sanitorium appear to be covered in occult symbols. When [Mikhail](Mikhail) looked at one symbol on the ceiling, it appeared to form into a mouth, which opened, revealing brown teeth and appeared to mouth some words. When he closed his eyes, the mouth vanished.
+
 [Douglas Henslowe](Douglas%20Henslowe) was self-admitted around 10 years ago. His family was locally notable and had money - it was not uncommon for the wealthy to have a sabbatical in the sanitorium, but their issues were generally less severe than Henslowe. Henslowe did leave briefly a few years ago to the [Henslowe Estate](Henslowe%20Estate), but was unsuccessful at integrating into society and returned after a few months.
