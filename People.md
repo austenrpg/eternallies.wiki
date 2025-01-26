@@ -1,6 +1,7 @@
 | Name | Description | Location |
 | ----------- | ----------- | ----------- |
 | [Hampton, Nurse](Nurse%20Hampton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
+| Henslowe, Douglas] | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Hickering, Frank](Frank%20Hickering) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | USA |
 | [Jenkins, Arthur](Arthur%20Jenkins) | Butler to Walter Winston | USA |
 | [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
