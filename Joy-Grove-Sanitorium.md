@@ -2,7 +2,7 @@ Address: 513 Henry Street, Savannah, GA
 
 A massive ivy-covered, red-brick building without any external grounds, located in the middle of the city.
 
-This facility was the residence of [Douglas Henslowe](Douglas%20Henslowe) since the envets of 1924, except for the period March 1933 to February 1934.
+This facility was the residence of [Douglas Henslowe](Douglas%20Henslowe) since the events of 1924, except for the period March 1933 to February 1934.
 
 ### Investigator's First Visit
 
