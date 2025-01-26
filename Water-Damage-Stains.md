@@ -11,3 +11,5 @@ This started in 1928. [Walter Winston](Walter%20Winston) was concerned about the
 [Janet Winston](Janet%20Winston%20Rogers) is initially vague when asked about it. She then confesses she does remember it. She found it creept and believed the house was haunted.
 
 [Nurse Hampton](Bethany%20Hampton) from the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) said she has seen similar patterns on the wall of the sanitorium.
+
+When a photo of the symbol was presented to [Douglas Henslowe](Douglas%20Henslowe), he became very agitated saying "This is it! It's still active! It's watching us! Where did you get it?". This contrasted with the symbols on the walls of the [Joy%20Grove%20Sanitorum] which he said he'd put there to protect him. When told this was found on the walls of [Winston's house](High%20Branch%20Manor), he started shouting "Walter, it's watching me" becoming more agitated until he was remvoed by orderlies.
