@@ -1,3 +1,5 @@
+### People
+
 | Name | Description | Location |
 | ----------- | ----------- | ----------- |
 | [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
@@ -12,3 +14,9 @@
 | [Stack, Vince](Vince%20Stack) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Winston, Walter](Walter%20Winston) | Pharma magnate | USA |
 | [Winston-Rogers, Janet](Janet%20Winston%20Rogers) | Daughter of Walter. Seeks answers to her father's past | USA |
+
+### Groups
+
+| Name | Description | Location |
+| ----------- | ----------- | ----------- |
+| [Walter Winstone's detective group](Winstons%20Detectives) | A group run by [Walter Winston's](Walter%20Winston) investigating cult activity | USA |
