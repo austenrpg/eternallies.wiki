@@ -6,6 +6,8 @@ Welcome to the Eternal Lies wiki!
 
 [Items](Items)
 
+[Entities](Entities)
+
 ---
 
 [Leads](Leads)
