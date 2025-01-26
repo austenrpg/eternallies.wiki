@@ -22,4 +22,4 @@ On arriving, [Henslowe](Douglas%20Henslowe) is told that [Walter](Walter%20Winst
 
 ![image](https://github.com/user-attachments/assets/370eef47-8874-46ca-8b4c-c0526a776b19)
 
-
+Henslowe confirms that [Job](Edgar%20Job) was in the cult and was present in the barn during the summoning of 1924. Job killed one of the detectives, [Vince Stack](Vince%20Stack).
