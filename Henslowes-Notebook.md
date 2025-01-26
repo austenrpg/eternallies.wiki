@@ -1,0 +1,1 @@
+[Douglas Henslowe](Douglas%20Henslowe) had created a notebook containing all the cult-related information that his group of detectives had collected. He had hidden it on [his estate](Henslowe%20Estate).
