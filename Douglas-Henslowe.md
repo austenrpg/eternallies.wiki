@@ -1,4 +1,4 @@
-An associate of [Walter Winston](Walter%20Winston).
+An associate of [Walter Winston](Walter%20Winston). He was one of [Winston's detectives](Winstons%20Detectives).
 
 ### Joy Grove Sanitorium
 
