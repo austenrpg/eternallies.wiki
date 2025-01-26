@@ -7,7 +7,7 @@
 | [Jenkins, Arthur](Arthur%20Jenkins) | Butler to Walter Winston | USA |
 | [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Kearns, Frank](Frank%20Kearns) | Pilot to the Winston family | USA |
-| [Keaton, Doctor Johnathan](Johnathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
+| [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Stack, Vince](Vince%20Stack) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Winston, Walter](Walter%20Winston) | Pharma magnate | USA |
