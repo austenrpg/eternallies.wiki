@@ -1,0 +1,1 @@
+A member of [Walter Winston's](Walter%20Winston) group of detectives.
