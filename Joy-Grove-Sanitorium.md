@@ -25,3 +25,5 @@ On arriving, [Henslowe](Douglas%20Henslowe) is told that [Walter](Walter%20Winst
 Henslowe confirms that [Job](Edgar%20Job) was in the cult and was present in the barn during the summoning of 1924. Job killed one of the detectives, [Vince Stack](Vince%20Stack).
 
 Henslowe was shown sketches of the symbols from the walls of the sanitorium. He said he put them there to protect them, at [Job's](Edger%20Job) instruction. When a photo of the [water damage symbol](Water%20Damage%20Symbol) was presented to him, he became very agitated saying "This is it! It's still active! It's watching us! Where did you get it?". When told this was found on the walls of [Winston's house](High%20Branch%20Manor), he started shouting "Walter, it's watching me" becoming more agitated until he was remvoed by orderlies.
+
+[Doctor Keaton](Jonathan%20Keaton) offers the investigators an opportunity to meet [Edgar Job](Edgar%20Job). They decline for now, saying they will return the next day.
