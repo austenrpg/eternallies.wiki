@@ -2,9 +2,7 @@ An associate of [Walter Winston](Walter%20Winston).
 
 ### Joy Grove Sanitorium
 
-He currently is a patient at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium).
-
-For the period between March 1933 and February 1934, he returned to the [family estate](Henslowe%20Estate), but this did not work out and he soon returned.
+He currently is a patient at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium). He was self-admitted around 10 years ago. His family was locally notable and had money - it was not uncommon for the wealthy to have a sabbatical in the sanitorium, but their issues were generally less severe than Henslowe. Henslowe did leave briefly a few years ago to the [Henslowe Estate](Henslowe%20Estate) for the period between March 1933 and February 1934, but was unsuccessful at integrating into society and returned after a few months.
 
 During his stays at Joy Grove, as well as the intervening period, he wrote [letters](Henslowe%20Letters) to Walter, referencing strange occurrences.
 
