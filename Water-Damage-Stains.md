@@ -10,4 +10,4 @@ This started in 1928. [Walter Winston](Walter%20Winston) was concerned about the
 
 [Janet Winston](Janet%20Winston%20Rogers) is initially vague when asked about it. She then confesses she does remember it. She found it creept and believed the house was haunted.
 
-[Nurse Hamptopn](Nurse%20Hampton) from the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) said she has seen similar patterns on the wall of the sanitorium.
+[Nurse Hampton](Nurse%20Hampton) from the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) said she has seen similar patterns on the wall of the sanitorium.
