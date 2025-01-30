@@ -12,6 +12,7 @@
 | [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Stack, Vince](Vince%20Stack) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
+| [Teake, Dr Lawrence](Lawrence%20Teake) | Head of the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Winston, Walter](Walter%20Winston) | Pharma magnate | USA |
 | [Winston-Rogers, Janet](Janet%20Winston%20Rogers) | Daughter of Walter. Seeks answers to her father's past | USA |
 
