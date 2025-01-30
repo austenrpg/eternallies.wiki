@@ -1,4 +1,6 @@
 Address: 513 Henry Street, Savannah, GA
+Built in 1894
+The head of the sanitarium is [Dr Lawrence Teake](Lawrence%20Teake).
 
 A massive ivy-covered, red-brick building without any external grounds, located in the middle of the city.
 
