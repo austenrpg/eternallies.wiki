@@ -4,4 +4,4 @@ Researching the symbols at a library found they came from a variety of religions
 
 These are related to the [Water Damage Stains](Water%20Damage%20Stains) in that Henslowe identified the water damage symbol as "watching" him.
 
-a piece of stone bearing one of these symbols from the Aksum Empire was found in the lockbox containing [Henslowe's Notes](Henslowes%20Notes) at his [estate])Henslowe%20Estate).
+a piece of stone bearing one of these symbols from the Aksum Empire was found in the lockbox containing [Henslowe's Notes](Henslowes%20Notes) at his [estate](Henslowe%20Estate).
