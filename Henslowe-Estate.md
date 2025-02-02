@@ -24,5 +24,18 @@ The back of the photo contained this information:
 
 ![image](https://github.com/user-attachments/assets/e5f9b36b-8309-4843-9dfa-756af1fcee42)
 
-asd
+Examing the twine reveals it is knotted in various places. The twine consists of 1-2 feet of twine dyed blue by ink, then a longer section not dyed but containing a knot. In total there are 4 knots in the twine. They are not evenly distributed.
+
+The team entered the grounds of the estate and tried to locate the place shown in the picture. It proved to show the rear of the house and was taken from the old cemetery on the property, from David
+![image](https://github.com/user-attachments/assets/8a3661d4-e629-40a4-97b5-338563b579dd)
+
+Using the key on the read of the photo, the investigators examines graves 8, 15 and 13, relating to the graves of Grant, John & Mary, Zacharian and Millicent. These graves all showed markings of blue ink on them, as did grave 6, from where the photo was taken. The twine was arranged so that the blue areas on the twine matched the graves, giving the following arrangement:
+
+![image](https://github.com/user-attachments/assets/49444f52-c14e-4104-9665-df507f4bc247)
+
+Extrapolating a line through opposite notes, and digging where these lines crossed, yielded a small metallic box, roughly the size of a cigar box, containing:
+
+[Henslowe's Notebook](Henslowes%20Notebook], wrapped in plastic along with a key.
+A flat piece of stone, roughly square, decorated with a glyph of a lidded eye. It has rough corners as though it had been ripped off from something. This appears to be an Aksum Empire warding symbol, matching one of the [warding synmbols](warding%20symbols) found at the [Joy Grove Sanitarium](Joy%20Grove%20Sanitarium).
+A very thin envelope containing [a letter addressed to W](Henslowe%20Stash%20Letter). The handwriting is [Henslowe](Douglas%20Henslowe)'s.
 
