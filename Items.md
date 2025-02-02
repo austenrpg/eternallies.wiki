@@ -1,5 +1,6 @@
 | Name | Location | Description |
 | -------- | -------- | -------- |
+| [Henslowe accounts](Henslowe%20Accounts) | [Henslowe Estate](Henslowe%20Estate) | The accounts of the Henslowe Estate |
 | [Henslowe letters](Henslowe%20Letters) | [High Branch Manor](High%20Branch%20Manor) | Strange letters from [Henslowe](Douglas%20Henslowe) to [Walter Winston](Walter%20Winston) |
 | [Henslowe notebook](Henslowe%20Notebook) | [High Branch Manor](High%20Branch%20Manor) | Information about the cult persued by [Henslowe](Douglas%20Henslowe) and [Winston](Walter%20Winston) |
 | [Henslowe's stash letter to Winston](Henslowe%20Stash%20Letter) | [Henslowe Estate](Henslowe%20Estate) | A letter from [Henslowe](Douglas%20Henslowe) to [Winston](Walter%20Winston) found in his stash |
