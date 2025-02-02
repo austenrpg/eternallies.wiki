@@ -1,4 +1,4 @@
-y: Michael
+by: Michael
 03 Nov 1934 - The investigators discuss matters over lunch at a diner after the visit to Douglas Henslowe at the Joy Grove Sanitarium.
 
 Scene 1 Still Nov 3rd, 1934
