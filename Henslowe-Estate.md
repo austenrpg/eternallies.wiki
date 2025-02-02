@@ -35,7 +35,7 @@ Using the key on the read of the photo, the investigators examines graves 8, 15 
 
 Extrapolating a line through opposite notes, and digging where these lines crossed, yielded a small metallic box, roughly the size of a cigar box, containing:
 
-* [A notebook](Henslowes%20Notebook], wrapped in plastic along with a key. The handwriting is [Henslowe](Douglas%20Henslowe)'s.
+* [A notebook](Henslowes%20Notebook), wrapped in plastic along with a key. The handwriting is [Henslowe](Douglas%20Henslowe)'s.
 * A flat piece of stone, roughly square, decorated with a glyph of a lidded eye. It has rough corners as though it had been ripped off from something. This appears to be an Aksum Empire warding symbol, matching one of the [warding synmbols](warding%20symbols) found at the [Joy Grove Sanitarium](Joy%20Grove%20Sanitarium).
 * A very thin envelope containing [a letter addressed to W](Henslowe%20Stash%20Letter). The handwriting is [Henslowe](Douglas%20Henslowe)'s.
 
