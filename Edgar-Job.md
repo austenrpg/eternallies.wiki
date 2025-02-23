@@ -1,3 +1,5 @@
-Job was in prison for murder. Apparently, multiple people died in the indident, although specifics are not known.
+Edgar Job is 35 years old. He claims to have been a maths genius at UCLA (from circa 1921) before meeting [Professor George Ayers](George%20Ayers) who started taking him to parties frequented by the rich and famous where sex and drug use was rampant. He became embroiled in what eventually proved to be a cult, performing rituals leading up to the summoning of [Gol-goroth](GolGoroth).
+
+Job was in prison for murder relating to the above incident.
 
 [Doctor Keaton](Jonathan%Keaton) heard about Job through a Californian colleague. Noth Job and Henslowe described a terrifying situation caused by a monster. Realising Job's delusions were very similar to Henslowe's, and that he needed psychological help, the doctor arranged his transfer from prison to [Joy Grove](Joy%20Grove%20Sanitorium). He believes both Job and Henslowe have externalized the fear from a terrible event into the form of a monster, fascinatingly in apparent very similar terms.
