@@ -1,1 +1,3 @@
-A member of [Echeverria](Echevveria)'s cult who introduced [Edgar Job](Edgar%20Job) to the cult.
+A professor at UCLA, he was also a member of [Echeverria](Echevveria)'s cult who introduced [Edgar Job](Edgar%20Job) to the cult.
+
+He was not present at the summong on [Gol-goroth](Gol-goroth) and his whereabouts are unknown.
