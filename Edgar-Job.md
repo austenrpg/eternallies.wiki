@@ -1,4 +1,4 @@
-Edgar Job is 35 years old. He claims to have been a maths genius at UCLA (from circa 1921) before meeting [Professor George Ayers](George%20Ayers) who started taking him to parties frequented by the rich and famous where sex and drug use was rampant. He became embroiled in what eventually proved to be a cult, performing rituals leading up to the summoning of [Gol-goroth](GolGoroth).
+Edgar Job is 35 years old. He claims to have been a maths genius at UCLA (from circa 1921) before meeting [Professor George Ayers](George%20Ayers) who started taking him to parties frequented by the rich and famous where sex and drug use was rampant (circa 1923). Over the course of ~2 years, he became embroiled in what eventually proved to be a cult, performing rituals leading up to the summoning of [Gol-goroth](GolGoroth).
 
 Job was in prison for murder relating to the above incident.
 
