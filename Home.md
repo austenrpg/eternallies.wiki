@@ -16,6 +16,8 @@ Welcome to the Eternal Lies wiki!
 
 [Investigators](Investigators)
 
+[Investigation Timeline](Investigation%20Timeline)
+
 ---
 
 [Session Logs](Session%20Logs)
