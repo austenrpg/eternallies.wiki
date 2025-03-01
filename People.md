@@ -2,7 +2,7 @@
 
 | Name | Description | Location |
 | ----------- | ----------- | ----------- |
-| [Ayers, George](George%20Ayers) | A member of Echeverria's cult who introduced Job to the group | USA |
+| [Ayers, George](George%20Ayers) | A member of Echavarria's cult who introduced Job to the group | USA |
 | [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Currothers, John](John%20Currothers) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | USA |
 | [Echavarria, Ramon](Ramon%20Echavarria) | Leader of the cult that summon Gol-goroth | USA |
