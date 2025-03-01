@@ -5,3 +5,5 @@
 | 3 November 1934 | Visited [Henslowe](Douglas%20Henslowe) | [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) |
 | 3 November 1934 | Visited library for research | Georgia |
 | 3 November 1934 | Visited [Henslowe](Douglas%20Henslowe)'s estate | [Henslowe Estate](Henslowe%20Estate) |
+| 4 November 1934 | Visited [Job](Edgar%20Job) | [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) |
+| 4 November 1934 | Rammed by a car rented to [Somdet] | [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) |
