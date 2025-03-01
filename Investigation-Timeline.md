@@ -12,6 +12,6 @@
 | 6 November 1934 | Investigate [Janet Winston-Rogers](Janet%20Winston%20Rogers) and [Somdet](Somdet) | NY, NY |
 | 7 November 1934 | Travel to Los Angeles | Los Angeles, CA |
 | 8 November 1934 | Get info on murders from LAPD | Los Angeles, CA |
-| | Investigate First Bank of Long Beach | |
-| | Dinner with Olivia |  |
+| | Investigate [First Bank of Long Beach](First%20Bank%20of%20Long%20Beach) | Los Angeles, CA |
+| | Dinner with [Olivia](Olivia%20Clarendon) | Michael's house, LA |
 
