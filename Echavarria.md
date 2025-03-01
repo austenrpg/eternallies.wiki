@@ -1,3 +1,3 @@
-The leader of the cult that summoned [Gol-goroth](Gol%20Golorth).
+The leader of the cult that summoned [Gol-goroth](Gol%20Goroth).
 
 Killed by [Vince Stack](Vince%20Stack).
