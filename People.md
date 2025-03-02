@@ -21,6 +21,7 @@
 | [Rogers, Horatio](Horatio%20Rogers) | [Winston-Rogers, Janet](Janet%20Winston%20Rogers)'s former husband. Deceased. | USA |
 | [Somdet](Somdet) | Siamese passport holders. Involved in the automative attack on the investigators | USA |
 | [Spend, Richard](Richard%20Spend) | Actor. Associate of [Clarendon, Olivia](Olivia%20Clarendon). Deceased. | USA |
+| [Spenzel, Yolanda](Yolanda%20Spenzel) | Sister of [Richard Spend](Richard%20Spend). Identified his body | USA |
 | [Stack, Vince](Vince%20Stack) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Teake, Dr Lawrence](Lawrence%20Teake) | Head of the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Winston, Walter](Walter%20Winston) | Pharma magnate | USA |
