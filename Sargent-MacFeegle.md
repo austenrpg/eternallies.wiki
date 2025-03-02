@@ -1,1 +1,1 @@
-Clerk at the LAPD. After accepting a bribe, he retrieved the [file](Police%20Report%201924%20Massacre) relating to the summoning massacre.
+Clerk at the LAPD. After accepting a bribe, he retrieved the [file](Police%20Report%201924%20Massacre) relating to the summoning massacre. He then took the investigators to find the case officer, [Walter Kriss](Walter%20Kriss).
