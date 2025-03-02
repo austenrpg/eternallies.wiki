@@ -1,1 +1,1 @@
-To do
+An actress and associate of [Robert](Robert). After questioning from [Mikhail](Mikhail), Robert reveals that Olivia has previously mentioned attending strange parties in LA.
