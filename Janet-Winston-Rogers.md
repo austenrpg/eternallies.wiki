@@ -9,4 +9,4 @@ On 31 October 1934, she engaged the investigators to look into her father's susp
 
 ### Investigation
 
-On November 2 1934, [Mikhail](Mikhail) asked law enforcement associates to look into Janet's background, suspicious of the sudden deaths of first her husband then her father.
+On November 2 1934, [Mikhail](Mikhail) asked law enforcement associates to look into Janet's background, suspicious of the sudden deaths of first her husband then her father. The evidence showed Horatio died after running off the road during a storm. There is no evidence to suggest foul play.
