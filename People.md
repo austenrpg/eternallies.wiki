@@ -3,6 +3,7 @@
 | Name | Description | Location |
 | ----------- | ----------- | ----------- |
 | [Ayers, George](George%20Ayers) | A member of Echavarria's cult who introduced Job to the group | USA |
+| [Cabrera, Detective](Detective%20Cabrera) | LAPD officer. Contact provided to [Mikhail](Mikhail) from his network | USA |
 | [Clarendon, Olivia](Olivia%20Clarendon) | Associate of [Robert](Robert), actress, attended cult parties | USA |
 | [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Currothers, John](John%20Currothers) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | USA |
