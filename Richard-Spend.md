@@ -1,0 +1,1 @@
+A former friend of [Olivia Clarendon](Olivia%20Clarendon). She informed [Robert](Robert) that he is dead.
