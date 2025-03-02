@@ -16,6 +16,7 @@
 | [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Kearns, Frank](Frank%20Kearns) | Pilot to the Winston family | USA |
 | [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
+| [Kriss, Detective Walter](Walter%20Kriss) | The investigator of the August 1924 massacre | USA |
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [MacFeegle, Sargent](Sargent%20MacFeegle) | Clerk at the LAPD. Helped procure the records of the summoning murders | USA |
 | [Rogers, Horatio](Horatio%20Rogers) | [Winston-Rogers, Janet](Janet%20Winston%20Rogers)'s former husband. Deceased. | USA |
