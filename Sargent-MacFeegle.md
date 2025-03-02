@@ -1,1 +1,1 @@
-Clerk at the LAPD. Helped procure the records of the summoning murders.
+Clerk at the LAPD. Helped procure the [file](Police%20Report%201924%20Massacre) relating to the summoning massacre.
