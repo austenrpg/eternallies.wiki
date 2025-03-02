@@ -3,18 +3,22 @@
 | Name | Description | Location |
 | ----------- | ----------- | ----------- |
 | [Ayers, George](George%20Ayers) | A member of Echavarria's cult who introduced Job to the group | USA |
-| [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Clarendon, Olivia](Olivia%20Clarendon) | Associate of [Robert](Robert), actress, attended cult parties | USA |
+| [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Currothers, John](John%20Currothers) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | USA |
 | [Echavarria, Ramon](Ramon%20Echavarria) | Leader of the cult that summon Gol-goroth | USA |
 | [Hampton, Nurse Bethany](Bethany%20Hampton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Henslowe, Douglas](Douglas%20Henslowe) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Henslowe, Mother](Mother%20Henslowe) | [Douglas Henslowe](Douglas%20Henslowe)'s mother | USA |
+| [Hickering, Francis](Francis%20Hickering) | Author of "Communion Rites of Victorian Death Cults" | Unknown |
 | [Jenkins, Arthur](Arthur%20Jenkins) | Butler to Walter Winston | USA |
 | [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Kearns, Frank](Frank%20Kearns) | Pilot to the Winston family | USA |
 | [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
+| [Rogers, Horatio](Horatio%20Rogers) | [Winston-Rogers, Janet](Janet%20Winston%20Rogers)'s former husband. Deceased. | USA |
+| [Somdet](Somdet) | Siamese passport holders. Involved in the automative attack on the investigators | USA |
+| [Spend, Richard](Richard%20Spend) | Actor. Associate of [Clarendon, Olivia](Olivia%20Clarendon). Deceased. | USA |
 | [Stack, Vince](Vince%20Stack) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Teake, Dr Lawrence](Lawrence%20Teake) | Head of the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
 | [Winston, Walter](Walter%20Winston) | Pharma magnate | USA |
