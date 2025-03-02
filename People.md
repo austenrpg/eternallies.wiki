@@ -19,6 +19,7 @@
 | [Kriss, Detective Walter](Walter%20Kriss) | The investigator of the August 1924 massacre | USA |
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [MacFeegle, Sargent](Sargent%20MacFeegle) | Clerk at the LAPD. Helped procure the records of the summoning murders | USA |
+| [Page, Phillis](Phillis%20Page) | Registered at same address of Frank Ayers | USA |
 | [Rogers, Horatio](Horatio%20Rogers) | [Winston-Rogers, Janet](Janet%20Winston%20Rogers)'s former husband. Deceased. | USA |
 | [Somdet](Somdet) | Siamese passport holders. Involved in the automative attack on the investigators | USA |
 | [Spend, Richard](Richard%20Spend) | Actor. Associate of [Clarendon, Olivia](Olivia%20Clarendon). Deceased. | USA |
