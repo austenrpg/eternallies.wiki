@@ -21,13 +21,16 @@
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [MacFeegle, Sargent](Sargent%20MacFeegle) | Clerk at the LAPD. Helped procure the records of the summoning murders | USA |
 | [Page, Phillis](Phillis%20Page) | Registered at same address of Frank Ayers | USA |
+| [Pizner, Jack](Jack-Pizner) | Private eye, hired to tail the investigators | USA |
 | [Rogers, Horatio](Horatio%20Rogers) | [Winston-Rogers, Janet](Janet%20Winston%20Rogers)'s former husband. Deceased. | USA |
 | [Somdet](Somdet) | Siamese passport holders. Involved in the automative attack on the investigators | USA |
 | [Spend, Richard](Richard%20Spend) | Actor. Associate of [Clarendon, Olivia](Olivia%20Clarendon). Deceased. | USA |
 | [Spenzel, Yolanda](Yolanda%20Spenzel) | Sister of [Richard Spend](Richard%20Spend). Identified his body | USA |
 | [Stack, Vince](Vince%20Stack) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Teake, Dr Lawrence](Lawrence%20Teake) | Head of the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | USA |
-| [Winston, Walter](Walter%20Winston) | Pharma magnate | USA |
+| [Trammel, Samson](Samson-Trammel) | Associate of Captain Walker | USA |
+| [Walker, Captain](Captain-Walker) | Hired PI to tail investigators | USA |
+| [Winston, Walter](Walter%20Winston) | Deceased pharma magnate | USA |
 | [Winston-Rogers, Janet](Janet%20Winston%20Rogers) | Daughter of Walter. Seeks answers to her father's past | USA |
 
 ### Groups
