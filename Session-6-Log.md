@@ -1,6 +1,6 @@
-# Session 8 - 16th March 2025
-# In-game date: 11th November 1934
-# Notes by: Michael 
+#### Session 8 - 16th March 2025
+#### In-game date: 11th November 1934
+#### Notes by: Michael 
 
 1: Discussions 
 
