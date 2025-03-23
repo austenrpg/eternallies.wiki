@@ -8,7 +8,7 @@
         * [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium), the facility where [Douglas Henslowe](Douglas%20Henslowe) has spent most of the last decade.
     * Los Angeles, CA
         * [Echavarria's Farmland](Echavarrias-Farmland), where the summoning ritual took place.
-        * The [FDIC], who took control of the assets of the [First Bank of Long Beach](First%20Bank%20of%20Long%20Beach).
+        * The [Federal Deposit Insurance Corporation](Federal-Deposit-Insurance-Corporation), who took control of the assets of the [First Bank of Long Beach](First%20Bank%20of%20Long%20Beach).
         * The [First Bank of Long Beach](First%20Bank%20of%20Long%20Beach), where [Henslowe](Douglas20Henslowe) stored his noters in a safety deposit box.
         * The [Holland house], previously owned by [Echavarrpa](Ramon-Echavarria).
         * The [Long Beach warehouse](Long-Beach-Warehouse) where [Henslowe](Douglas20Henslowe)'s safety deposit box was ultimately found.
