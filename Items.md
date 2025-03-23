@@ -8,5 +8,6 @@
 | [Henslowe's stash letter to Winston](Henslowe%20Stash%20Letter) | [Henslowe Estate](Henslowe%20Estate) | A letter from [Henslowe](Douglas%20Henslowe) to [Winston](Walter%20Winston) found in his stash |
 | [Job medical accounts](Job%20Medical%20Accounts) |  [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | Accounts for Job's treatment at the sanitorium |
 | [Police Report 1924 Massacre](Police%20Report%201924%20Massacre) | LAPD Archive | Detective's report on the murders at the August 1924 summoning |
+| [Safety Deposit Box Key](Safety%20Deposit%20Box%20Key) | [Henslowe Estate](Henslowe%20Estate) | Key no 431 for a safety dewposit box at the First Bank of Long Beach |
 | [Water Damage Stains](Water%20Damage%20Stains) | [High Branch Manor](High%20Branch%20Manor) | Unusual water stains that appeared on the walls |
 | [Warding Symbols](Warding%20Symbols) | [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | Symbols drawn on the walls by [Henslowe](Douglas%20Henslowe) and [Job](Edgar%20Job) for protection |
