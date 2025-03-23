@@ -15,4 +15,18 @@
 | | Visit hall of records for addresses etc | Los Angeles, CA |
 | | Investigate [First Bank of Long Beach](First%20Bank%20of%20Long%20Beach) | Los Angeles, CA |
 | | Dinner with [Olivia](Olivia%20Clarendon) | Michael's house, LA |
+| 9 November 1934 | Visit to [Echavarria's farmland](Echavarrias-Farmland) | NY, NY |
+| | Tailed back by [Jack Pizner](Jack-Pizner). Managed to lose him. | NY, NY |
+| | Visit to [FDIC](Federal-Deposit-Insurance-Corporation) | NY, NY |
+| 10 November 1934 | Visit to LAPD to get license plate of tail from yesterday | NY, NY |
+| | Visit to offices of Mr Holland | NY, NY |
+| | Collected contents of safety deposit box from [Long Beach warehouse](Long-Beach-Warehouse) | NY, NY |
+| | Visited [Yolanda Spenzel](Yolanda-Spenzel) | NY, NY |
+| 11 November 1934 | Visit to library to investigate issues arising freom the [accounts](Cult-Accounts) | NY, NY |
+| | Visit to the [Holland house](Holland-House) to try and find out what happened to [Echavarria](Ramon-Echavarria)'s possessions | NY, NY |
+| | Visit to the private investigator [Jack Pizner](Jack-Pizner) | NY, NY |
+| | Visit to the library to investigate [Walker](Captain-Walker) and [Trammel](Samson-Trammel) | NY, NY |
+| | Visit to [Magnificent Villa Auction Services](Magnificent-Villa-Auction-Services) to try and locate [Echavarria](Ramon-Echavarria)'s books | NY, NY |
+| | Visit to LAPD to investigate Walker et al | NY, NY |
+| | Meeting with [Buchwald](Abraham-Buchwald), the cult accountant | NY, NY |
 
