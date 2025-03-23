@@ -1,4 +1,4 @@
-The farmland previously owned by [Echavarria](Ramon-Echavvaria), where the summoning of [Gol-goroth](Gol-gorth) took place in August 1924. It is nwo owned by [Sunnyside State development](Sunnyside-State-Development).
+The farmland previously owned by [Echavarria](Ramon-Echavvaria), where the summoning of [Gol-goroth](Gol-goroth) took place in August 1924. It is nwo owned by [Sunnyside State development](Sunnyside-State-Development).
 
 The investigators visited on 9 Novmber 1934.
 
