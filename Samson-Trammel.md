@@ -1,0 +1,1 @@
+An associate of [Captain Walker](Captain-Walker), both live in a [mansion in Pasadena](https://github.com/austenrpg/eternallies/wiki/Pasadena-Mansion).
