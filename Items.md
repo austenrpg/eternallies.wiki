@@ -1,5 +1,7 @@
 | Name | Location | Description |
 | -------- | -------- | -------- |
+| [Cult accounts](Cult-Accounts) | [Henslowe](Douglas-Henslowe)'s safety deposit box | The accounts of the cult of Gol-Goroth |
+| [Cult party photographs](Cult-Party-Photographs) | [Henslowe](Douglas-Henslowe)'s safety deposit box | Photos from the cult sex parties |
 | [Henslowe accounts](Henslowe%20Accounts) | [Henslowe Estate](Henslowe%20Estate) | The accounts of the Henslowe Estate |
 | [Henslowe letters](Henslowe%20Letters) | [High Branch Manor](High%20Branch%20Manor) | Strange letters from [Henslowe](Douglas%20Henslowe) to [Walter Winston](Walter%20Winston) |
 | [Henslowe medical accounts](Henslowe%20Medical%20Accounts) | [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | Accounts for Henslowe's treatment at the sanitorium |
@@ -7,6 +9,7 @@
 | [Henslowe notebook](Henslowe%20Notebook) | [High Branch Manor](High%20Branch%20Manor) | Information about the cult persued by [Henslowe](Douglas%20Henslowe) and [Winston](Walter%20Winston) |
 | [Henslowe's stash letter to Winston](Henslowe%20Stash%20Letter) | [Henslowe Estate](Henslowe%20Estate) | A letter from [Henslowe](Douglas%20Henslowe) to [Winston](Walter%20Winston) found in his stash |
 | [Job medical accounts](Job%20Medical%20Accounts) |  [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | Accounts for Job's treatment at the sanitorium |
+| [LA Postcard](LA-Postcard) | [Henslowe](Douglas-Henslowe)'s safety deposit box | A postcard with clues to aliases used in the [cult accounts](Cult-Accounts) |
 | [Police Report 1924 Massacre](Police%20Report%201924%20Massacre) | LAPD Archive | Detective's report on the murders at the August 1924 summoning |
 | [Safety Deposit Box Key](Safety%20Deposit%20Box%20Key) | [Henslowe Estate](Henslowe%20Estate) | Key no 431 for a safety dewposit box at the First Bank of Long Beach |
 | [Water Damage Stains](Water%20Damage%20Stains) | [High Branch Manor](High%20Branch%20Manor) | Unusual water stains that appeared on the walls |
