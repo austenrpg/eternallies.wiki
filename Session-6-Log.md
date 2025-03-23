@@ -1,21 +1,75 @@
-#### Session 8 - 16th March 2025
-#### In-game date: 11th November 1934
-#### Notes by: Michael 
+#### Session 6 - 2nd March 2025
+#### In-game date: 8th November 1934
+#### Notes by: William
 
-1: Discussions 
+Present:
+* Robert (Nix)
+* Mikhail (Ani)
+* William (Austen)
+* Nolan (GE5131)
+* Ralph (Sam)
+* Michael (Maulie)
 
-Discussing what to do, Robert and Mikhail would be meeting the Pi soon, their meeting being at 2 pm. Leaving them all some spots to plan. Discussing going to the auction home and meeting George Ayer they quickly learn that the magnificent Villa auction home was the same address as Buchwald. Discussing this revelation they decided on two points of strategy. Seeing if they would all visit the PI or would they split up and check the Magnificent Villa. Met with a female voice they arranged a meeting with them at 4 pm the same day. After talking they discuss focusing on the Pi first. With Ralph talking about how dangerous A Pi could be. Michael asked if he is ever restless as he had mentioned it before.
+Scene 1 - end of the diner party at Robert's house
 
-2: Scouting/meeting the PI 
+Olivia is glad not to have attended the summoning.
+The dinner wraps up.
+Olivia bids farewell to Robert and leaves.
 
-After deciding to go all together to meet the Pi, they headed out early to scout the building. Taking there place in a Cafe across from the building they kept an eye on the building. Which a hour earlier than the meeting is to take place they found themselves seeing Pi, Jack Pizner. Making their way to their office. Seven stories up. Planning out their moves. They decided to cover the routes of escape. With Ralph covering the fire exit, Nolan in his car, and Michael in the main lobby. While Mikhail, Robert, and William head to meet with the Pi. Meeting Jack Pizner the group gives their fake name as they start to learn about what he does. This comes relatively easily from the group who noticing that their gun was in the holster still they start to lie about what they need. Making a story about needing to trust someone. They quickly drop the act as the Pi start to talk about who they actually are. Though guessing their names wrong they start to talk about how their client would not wish to have things undisturbed. Before which the group had threatened him. But when asked about if his employers were George Ayer or Buchwald. They learn that it was in fact neither of them. Giving interest into who this client could have been. Mikhail drawing his gun told him to move away from the safe. Robert moved to see inside the safe after Pizner said he couldn’t they found it had in fact held an envelope and grabbing it they placed the envelope on the table in front of the group using it basically to say they should leave and being paid off to do so. Threatening the party after they tossed the envelope back the party would instead try to convince them otherwise. Heckling with the Pi they learned that the envelope held 1000 dollars which they said they could tell the name of them and hire them. Which they would need to pay twice as much to do so. Which they learned the name of the man who hired him. That being Captain Walker. Who was under Mr Samson Trammel in pasadena. Opening a drawer, the  Pi pulls out a piece of paper which passing them to the group holds their names and descriptions of them all. Getting the address of Captain Walker. Leaving the office they talked with Ralph Hass and gave the information about it. Explaining what the Pi was like. Ultimately concluding that he was a dick.
+9 November 1934
 
-3: Next plans. 
+Scene 2 - Breakfast
 
-Making their way out the group decides to split up. With Robert, Michael, and Nolan making their way to the Villa auctions and Mikhail, Ralph and William making their way to the Library and to the Police station afterward. Looking through the Library Ralph Mikhail and William made their way to find anything on Captain Walker. Rather than finding nothing much on them, though they did find the house plans for his house instead. 
+Discussion on what we will do. We have the addresses of Echavarria's properties as well as George Ayers (and Phillis Page) and Yolanda Spenzel. We also have to visit the FDIC to track down the safety deposit box. Key number 431. The lack of ID to access the box is raised. Robert is going to try and get a fake ID made by the props department. He manages to get a commitment to produce something and drop it off later that day, but he is suspicious of the quality.
 
-Moving forward with Robert Michael and Nolan. They found themselves in a similar building where they had met The Pi in. Nolan made sure they had a couple of escape routes if anything went wrong. Moved into the office after finding it. They met a Robert Spencer. Meeting them they started to talk. Checking that this is a proper place of work which seemed to be the case. However, they did ask about seeing if there were any books that they held. Learning that the books were sold off to someone else.
+Echavarria's house is now owned by the Holland family. The farmland is owned by Sunnyside State development.
 
-Heading to the police station Mikhail would talk to their contact and quickly learn that Walker had people in the police station. Who seemed to make the groups work harder. Though the contact would mention that Walker could possibly move drugs, but also that they possibly were a user as well. But giving information to Walker, Mikhail did talk about something of a drug bust if they did so but they did say that the worry about police now coming and knowing what was up was a certainty. 
+Mikhail suggests Robert uses his connections to try and find out more about Ayers and Phillis Page, the Holland family and Yolanda. He does and the contact will get back to Robert tomorrow.
 
-Making their way to the second floor they meet with Buchwald. Though making their way to meet him they said they needed more under-the-table help which they got a stern no. After dropping the name of Enchiverra and his code name he turned pale and started to spill the beans on what he had done. Explaining what happened they learned that he had been selling the drug, finding it to be a know-a-guy kind of deal rather than from cornersides. A door-to-door get-through a friend of a friend. 
+Ralph will try and find out more about the creature Gol-goroth.
+
+We head for the farmland to take a look.
+
+Scene 3 - Echavarria's Old Farmland
+
+While some farms still exist, much of the land is being developed for housing. We arrive at the correct lot at midday. The barn and farm structure remain, although they are very dilapidated and ravaged by nature. Construction is going on in the adjacent lot.
+
+We look around. The fire appears to be the cause of the structural collapse. The barn suffered more damage. There are occult symbols visible in some of the wooden beams and rocks. There is an arrangement of flat stones inscribed with symbols near the barn. Inspecting them, it seems like it was part of a ring around the barn. The symbols on the rocks appear to be from two different sets. They are not warding symbols. The sets seem to alternate between rocks. They appear to have been selected for their flatness rather than composition. We take photos.
+
+Robert and William go into the farmhouse. There is evidence that there have been recent efforts to pull it down. it does not appear to have been lived in. We spot a small bottle. It appears to be of high quality. The bottom is broken. It is attached to a chain. We take it and examine it. It has no smell. It is reminiscent of Olivia's story of being given small doses of drugs on entering Echavarria's party.
+
+Interlude: Michael has mike issues :)
+
+Ralph is bitten by a feral cat. It leaves an odd mark, with misshapen teeth. It flees outside.
+
+We are approached by a worker (Ronald Davis) who asks what we are doing here. Robert says he is scouting for locations. He gives a fake name (James Madison) as does Michael (Scott Ridley) and is advised to call head office. He appears to be dodgy. When asked about why this lot was skipped, he says they had initially started to work on it (hence the recent damage to the farmhouse) but this was abandoned after there was some trouble - workers bitten by snakes x 2 and a wild dog.
+
+We search for signs of blood trails mentioned in the police report. We find some and follow it towards a nearby hill. We find a faint set of tire tracks. A car parked here would be hidden from the farm. A second set of old tire tracks is found near the barn. It looks like many cars were parked here.
+
+We leave and return to Robert's house. Mikhail notices we are being followed. We carry on until we find another construction site. We pull over to see what the tail will do. We make a note of the license. The car drives past. Mikhail gets a glimpse of the driver, the only person in the car. He's an average American Joe. We turn around and flee. We see them do the same in the distance but we manage to lose them.
+
+Scene 4 - Robert's house
+
+The fake ID has been delivered. Michael spots issues with it and manages to fix it up to correct them. Robert dons a disguise to make him look more like Henslowe. Mikhail has a bath. Everybody else leave for the FDIC.
+
+Scene 5 - FDIC
+
+Ralph, Nolan and William stay in the car outside. Michael and Robert go in and speak to the receptionist. They explain they want to access the box. The receptionist checks the ID and looks up the box - it is in a warehouse in Long Beach. She gives them the address and says they will likely be closed now.
+
+Montage - Robert is going out on the town to maintain his public profile, the rest are not invited. Mikhail is getting a massage. The others are doing their own stuff.
+
+10 November 1934
+
+Scene 6 - Breakfast
+
+Everyone feels rested. An envelope arrives from the fixer.
+
+The Holland family bought Echavarria's home at auction in 1924. The wife does not work, 2 young kids, the husband is a relatively successful real estate agent, focusing on homes for the rich and famous.
+
+Yolanda Spenzel seems to be clean - sister of a famous actor (Spend), she was left in poverty when he died and ended up working as a maid.
+
+There is some info on George Ayers but nothing in the last decade. He still holds a position at UCLA. He may be inactive or elsewhere.
+
+Phillis Page is an academic at UCLA in physics. She joined 7-8 years ago. She is somewhat successful in her academic life but she is generally unremarkable.
+
+Session ends
