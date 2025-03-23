@@ -12,4 +12,3 @@
         * The [First Bank of Long Beach](First%20Bank%20of%20Long%20Beach), where [Henslowe](Douglas20Henslowe) stored his noters in a safety deposit box.
         * The [Holland house](Holland-House), previously owned by [Echavarria](Ramon-Echavarria).
         * The [Long Beach warehouse](Long-Beach-Warehouse) where [Henslowe](Douglas20Henslowe)'s safety deposit box was ultimately found.
-        * The offices of [Sunnyside State](Sunnyside-State-Office), where Mr Holland works.
