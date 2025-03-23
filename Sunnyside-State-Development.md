@@ -1,0 +1,1 @@
+The current owners of the farmland previously owned by [Echavarria](Ramon-Echavarria), where the summoning ritual took place in August 1924.
