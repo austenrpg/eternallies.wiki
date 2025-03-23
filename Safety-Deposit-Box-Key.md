@@ -1,0 +1,1 @@
+Number 431, found in [Henslowe](Douglas%%20Henslowe)'s stash, for a safety deposit box at the [First Bank of Long Beach](First%20Bank%20of%20Long%20Beach).
