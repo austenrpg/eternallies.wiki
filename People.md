@@ -23,7 +23,7 @@
 | [MacFeegle, Sargent](Sargent%20MacFeegle) | Clerk at the LAPD. Helped procure the records of the summoning murders | LA, USA |
 | [Page, Phillis](Phillis%20Page) | Registered at same address of Frank Ayers | LA, USA |
 | [Pizner, Jack](Jack-Pizner) | Private eye, hired to tail the investigators | LA, USA |
-| [Rogers, Horatio](Horatio%20Rogers) | [Winston-Rogers, Janet](Janet%20Winston%20Rogers)'s former husband. Deceased. | NY, USA |
+| [Rogers, Horatio](Horatio%20Rogers) | [Janet Winston-Rogers](Janet%20Winston%20Rogers)'s former husband. Deceased. | NY, USA |
 | [Somdet](Somdet) | Siamese passport holders. Involved in the automative attack on the investigators | GA?, USA |
 | [Spend, Richard](Richard%20Spend) | Actor. Associate of [Clarendon, Olivia](Olivia%20Clarendon). Deceased. | LA, USA |
 | [Spenzel, Yolanda](Yolanda%20Spenzel) | Sister of [Richard Spend](Richard%20Spend). Identified his body | LA, USA |
