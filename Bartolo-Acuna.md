@@ -1,0 +1,1 @@
+A professor from Madrid who is researching the [Liar From Beyond](Liar-From-Beyond). He [retranslated a rare lore book](Acuna-Translation) and discovered new facts.
