@@ -12,5 +12,6 @@
 | [LA Postcard](LA-Postcard) | [Henslowe](Douglas-Henslowe)'s safety deposit box | A postcard with clues to aliases used in the [cult accounts](Cult-Accounts) |
 | [Police Report 1924 Massacre](Police%20Report%201924%20Massacre) | LAPD Archive | Detective's report on the murders at the August 1924 summoning |
 | [Safety Deposit Box Key](Safety%20Deposit%20Box%20Key) | [Henslowe Estate](Henslowe%20Estate) | Key no 431 for a safety dewposit box at the First Bank of Long Beach |
+| [Walker Letter](Walker-Letter) | Pizner's Office | A letter from [Captain Walker](Captain-Walker) to [Jack Pizner](Jack-Pizner) with instructions on how to deal with the investigators |
 | [Water Damage Stains](Water%20Damage%20Stains) | [High Branch Manor](High%20Branch%20Manor) | Unusual water stains that appeared on the walls |
 | [Warding Symbols](Warding%20Symbols) | [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | Symbols drawn on the walls by [Henslowe](Douglas%20Henslowe) and [Job](Edgar%20Job) for protection |
