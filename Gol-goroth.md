@@ -4,4 +4,4 @@ Also known as "[The Thing With 1000 Mouths](The%20Thing%20With%201000%20Mouths)"
 
 Described by [Job](Edgar%20Job) as "big, weird long limbs, no head but lots of mouths everywhere".
 
-Ralph's research indicates that Gol-goroth is an old god, associated with monoliths. There are no documented instances of cults currently worshipping him but historically they existed in both Europe and Central America.
+[Ralph](Ralph)'s research indicates that Gol-goroth is an old god, associated with monoliths. There are no documented instances of cults currently worshipping him but historically they existed in both Europe and Central America.
