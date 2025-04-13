@@ -1,0 +1,1 @@
+Departmental administrator for [UCLA](UCLA). She took the investigators to meet [Professor Hamish MacDunn](Hamish-MacDunn) to explain what had happened to [Ayers](George-Ayers) and gave them access to [Ayers' belongings](Ayers-Belongings) in the storage basement.
