@@ -1,0 +1,3 @@
+Head of the history department at UCLA.
+
+The investigators were sent to him when trying to locate [George Ayers](George-Ayers) at the university. He tells us Ayers is overseas on an expedition and has not been heard from for a while. After further questioning, it is revealed that Ayers requested permission to go to Ethopia to pursue an ancient dig site in 1924. He went alone and initially sent back reports but these stopped around a decade before. He reveals that they have not informed anyone of this as they still receive payment for Ayers as a member of the faculty. He gives us permission to examine [Ayers' belongings](Ayers-Belongings) but stresses he does not want to know if we find evidence of his fate, and agrees a deal with us to maintain this secret.
