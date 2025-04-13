@@ -1,5 +1,6 @@
 | Name | Location | Description |
 | -------- | -------- | -------- |
+| [Acuna Translation](Acuna-Translation) | Madrid | A translation of a rare lore book by [Bartolo Acuna](Bartolo-Acuna) |
 | [Ayers' belongings](Ayers-Belongings) | UCLA | The effects of Geroge Ayers left at the university |
 | [Ayers' Itinerary](Ayers-Itinerary) | UCLA | The itinerary for Ayers' trip to Ethiopia |
 | [Ayers; Research](Ayers-Research) | UCLA | Ayer's research into [Gol-goroth](Gol-goroth) and related matters |
