@@ -10,6 +10,7 @@
 | [Henslowe's stash letter to Winston](Henslowe%20Stash%20Letter) | [Henslowe Estate](Henslowe%20Estate) | A letter from [Henslowe](Douglas%20Henslowe) to [Winston](Walter%20Winston) found in his stash |
 | [Job medical accounts](Job%20Medical%20Accounts) |  [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | Accounts for Job's treatment at the sanitorium |
 | [LA Postcard](LA-Postcard) | [Henslowe](Douglas-Henslowe)'s safety deposit box | A postcard with clues to aliases used in the [cult accounts](Cult-Accounts) |
+| [Lot 18](Lot-18) | UCLA | A collection of [Echavarria](Ramon-Echavarria)'s books bought by UCLA on behalf of [Ayers](George-Ayers) |
 | [Police Report 1924 Massacre](Police%20Report%201924%20Massacre) | LAPD Archive | Detective's report on the murders at the August 1924 summoning |
 | [Safety Deposit Box Key](Safety%20Deposit%20Box%20Key) | [Henslowe Estate](Henslowe%20Estate) | Key no 431 for a safety dewposit box at the First Bank of Long Beach |
 | [Walker Letter](Walker-Letter) | Pizner's Office | A letter from [Captain Walker](Captain-Walker) to [Jack Pizner](Jack-Pizner) with instructions on how to deal with the investigators |
