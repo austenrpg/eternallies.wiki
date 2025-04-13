@@ -42,5 +42,6 @@
 | ----------- | ----------- | ----------- |
 | [Magnificent Villa Auction Services](Magnificent-Villa-Auction-Services) | Took possession of much of Echavarria's estate. Also address shared by Buchwald | LA, USA |
 | [Sunnyside State Development](Sunnyside-State-Development) | The current owners of [Echavarria's farmland](Echavarrias-Farmland) | LA, USA |
+| [UCLA](UCLA) | The University of California, Los Angeles | LA, USA |
 | [Walter Winstone's detective group](Winstons%20Detectives) | A group run by [Walter Winston's](Walter%20Winston) investigating cult activity | USA |
 
