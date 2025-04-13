@@ -1,0 +1,1 @@
+A woman identified by [Buchwald](Abraham-Buchwald) from the [party photos](Cult-Party-Photographs) as being a member of the inner circle of [Echavarria](Ramon-Echavarria)'s cult.
