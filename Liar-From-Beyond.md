@@ -1,0 +1,1 @@
+An entity that was apparently the real target of [Echavarria](Ramon-Echavarria)'s cult worship and attempted summoning, with [Gol-goroth](Gol-Goroth) apparently only being used as a "front".
