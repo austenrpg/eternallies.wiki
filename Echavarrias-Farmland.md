@@ -4,7 +4,7 @@ The investigators visited on 9 Novmber 1934.
 
 While some farms in the area still exist, much of the land is in the process of being redeveloped for housing. Echararria's plot still houses the barn and farmhouse structures, although both are seriously dilapidated and ravaged by nature.
 
-The fire appears to be the main cause of the structural collapse of the barn. Occult symbols are visible in the wooden beams and on rocks around the barn. Closer inspection revealed that they appeared to be set in a ring around the barn, adorned with two different, alternating sets of symbols which did not appear to be warding symbols.
+The fire appears to be the main cause of the structural collapse of the barn. Occult symbols are visible in the wooden beams and on rocks around the barn. Closer inspection revealed that they appeared to be set in a ring around the barn, adorned with two different, alternating sets of symbols which did not appear to be warding symbols. [Ralph](Ralph) investigated further and foudn the symbols on the rocks seem to be of two sets, with one associated with "summoning" and the other with "intent or focus".
 
 The farmhouse appears to have suffered damage from a recent attempt to demolish it, althoug this was not completed. It did not appear to have been lived in. A search revealed a [small bottle](Small-Bottle) of apparent high quality, on a chain and with a broken bottom. This was reminiscent of [Olivia](Olivia-Clarendon)'s story about small doses of drugs being given out at Echavarria's parties.
 
