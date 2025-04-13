@@ -4,6 +4,7 @@
 | ----------- | ----------- | ----------- |
 | [Ayers, George](George%20Ayers) | A member of Echavarria's cult who introduced Job to the group | LA, USA |
 | [Buchwald, Abraham](Abraham-Buchwald) | The accountant for the cult | LA, USA |
+| [Burnish, Samantha](Samantha-Burnish) | Administrator at UCLA | LA, USA |
 | [Cabrera, Detective](Detective%20Cabrera) | LAPD officer. Contact provided to [Mikhail](Mikhail) from his network | LA, USA |
 | [Clarendon, Olivia](Olivia%20Clarendon) | Associate of [Robert](Robert), actress, attended a cult party | LA, USA |
 | [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
@@ -20,9 +21,11 @@
 | [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
 | [Kriss, Detective Walter](Walter%20Kriss) | The investigator of the August 1924 massacre | LA, USA |
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
+| [MacDunn, Professor Hamish](Hamish-MacDunn) | Departmental head at UCLA | USA |
 | [MacFeegle, Sargent](Sargent%20MacFeegle) | Clerk at the LAPD. Helped procure the records of the summoning murders | LA, USA |
 | [Page, Phillis](Phillis%20Page) | Registered at same address of Frank Ayers | LA, USA |
 | [Pizner, Jack](Jack-Pizner) | Private eye, hired to tail the investigators | LA, USA |
+| [Roman, Dr Mike](Mike-Roman) | Lecturer at UCLA | LA, USA |
 | [Rogers, Horatio](Horatio%20Rogers) | [Janet Winston-Rogers](Janet%20Winston%20Rogers)'s former husband. Deceased. | NY, USA |
 | [Siamese Woman, Unknown](Unknown-Siamese-Woman) | A member of [Echavarria](Ramon-Echavarria)'s inner circle | LA, USA |
 | [Somdet](Somdet) | Siamese passport holders. Involved in the automative attack on the investigators | GA?, USA |
