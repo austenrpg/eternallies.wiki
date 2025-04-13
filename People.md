@@ -2,6 +2,7 @@
 
 | Name | Description | Location |
 | ----------- | ----------- | ----------- |
+| [Acuna, Bartolo](Bartolo-Acuna) | A professor researching the [Liar From Beyond](Liar-From-Beyond) | Madrid, Spain |
 | [Ayers, George](George%20Ayers) | A member of Echavarria's cult who introduced Job to the group | LA, USA |
 | [Buchwald, Abraham](Abraham-Buchwald) | The accountant for the cult | LA, USA |
 | [Burnish, Samantha](Samantha-Burnish) | Administrator at UCLA | LA, USA |
