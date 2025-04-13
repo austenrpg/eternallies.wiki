@@ -1,5 +1,6 @@
 | Name | Location | Description |
 | -------- | -------- | -------- |
+| [Ayers' belongings](Ayers-Belongings) | UCLA | The effects of Geroge Ayers left at the university |
 | [Cult accounts](Cult-Accounts) | [Henslowe](Douglas-Henslowe)'s safety deposit box | The accounts of the cult of Gol-Goroth |
 | [Cult party photographs](Cult-Party-Photographs) | [Henslowe](Douglas-Henslowe)'s safety deposit box | Photos from the cult sex parties |
 | [Henslowe accounts](Henslowe%20Accounts) | [Henslowe Estate](Henslowe%20Estate) | The accounts of the Henslowe Estate |
