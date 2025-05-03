@@ -11,3 +11,5 @@ In addition to the annotations mentioned above, there are additional annotations
 some sort). These notes identify the Black Stone – that curious, sinister monolith that broods among the mountains of Hungary – as the “spikes of his world” and the “ladders of faith” (intimating, perhaps, that other such monoliths might exist). It is described as octagonal in shape, some sixteen feet in height and about a foot and a half thick. Its surface had evidently once been highly polished, but it was now (according to von Junzt) thickly dented as if savage efforts had been made to demolish it (although to little effect). The travelogue draws parallels between the surviving symbols upon the Black Stone and “crude scratches on a gigantic and strangely symmetrical rock in a lost valley of the Yucatan”. A note of commentary remarks, “The God of the Black Stone cannot be summoned without the link of His stone or the Fire of his Jewel.
 
 The text contains several rituals.
+
+Read (and stolen) by [Ralph](Ralph).
