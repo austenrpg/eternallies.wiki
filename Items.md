@@ -14,9 +14,11 @@
 | [Henslowe medical records](Henslowe%20Medical%20Records) | [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | Henslowe's medical records from the sanitorium |
 | [Henslowe notebook](Henslowe%20Notebook) | [High Branch Manor](High%20Branch%20Manor) | Information about the cult persued by [Henslowe](Douglas%20Henslowe) and [Winston](Walter%20Winston) |
 | [Henslowe's stash letter to Winston](Henslowe%20Stash%20Letter) | [Henslowe Estate](Henslowe%20Estate) | A letter from [Henslowe](Douglas%20Henslowe) to [Winston](Walter%20Winston) found in his stash |
+| [Holy Cross](Holy-Cross) | [Trammel's House](Trammels-House) | Used by [Genial Brooker](Genial-Brooker) to kill the [mouth stone](Mouth-Stone) |
 | [Job medical accounts](Job%20Medical%20Accounts) |  [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | Accounts for Job's treatment at the sanitorium |
 | [LA Postcard](LA-Postcard) | [Henslowe](Douglas-Henslowe)'s safety deposit box | A postcard with clues to aliases used in the [cult accounts](Cult-Accounts) |
 | [Lot 18](Lot-18) | UCLA | A collection of [Echavarria](Ramon-Echavarria)'s books bought by UCLA on behalf of [Ayers](George-Ayers) |
+| [Mouth Stone](Mouth-Stone) | [Trammel's house](Trammels-House) | A stone that formed a mouth after being ejaculated on by [Trammel](Samson-Trammel) | 
 | [Police Report 1924 Massacre](Police%20Report%201924%20Massacre) | LAPD Archive | Detective's report on the murders at the August 1924 summoning |
 | [Rift of the Maw](Rift-of-the-Maw) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
 | [Safety Deposit Box Key](Safety%20Deposit%20Box%20Key) | [Henslowe Estate](Henslowe%20Estate) | Key no 431 for a safety dewposit box at the First Bank of Long Beach |
