@@ -21,4 +21,4 @@ While the house is not humid, some of the walls of the house unexpectedly host [
 
 | Date | Description |
 | -------- | -------- | 
-| 1 November 1934 | [Initial visit](High-Branch-Manor-1-November-1934) by investigators |
+| [1 November 1934](High-Branch-Manor-1-November-1934) | Initial visit by investigators |
