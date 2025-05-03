@@ -4,6 +4,7 @@
 | ----------- | ----------- | ----------- |
 | [Acuna, Bartolo](Bartolo-Acuna) | A professor researching the [Liar From Beyond](Liar-From-Beyond) | Madrid, Spain |
 | [Ayers, George](George%20Ayers) | A member of Echavarria's cult who introduced Job to the group | LA, USA |
+| [Brooker, Genial](Genial-Brooker) | Gardener at the property next to [Trammel's house](Trammels-House) | LA, USA |
 | [Buchwald, Abraham](Abraham-Buchwald) | The accountant for the cult | LA, USA |
 | [Burnish, Samantha](Samantha-Burnish) | Administrator at UCLA | LA, USA |
 | [Cabrera, Detective](Detective%20Cabrera) | LAPD officer. Contact provided to [Mikhail](Mikhail) from his network | LA, USA |
