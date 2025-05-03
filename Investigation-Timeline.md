@@ -7,7 +7,7 @@
 |  | Visited library for research | Savannah, GA |
 |  | [Visited](Henslowe-Estate-3-November-1934) [Henslowe](Douglas-Henslowe)'s estate | [Henslowe Estate](Henslowe-Estate) |
 | 4 November 1934 | [Visited](Joy-grove-Sanitorium-4-November-1934) [Job](Edgar-Job) | [Joy Grove Sanitorium](Joy-Grove-Sanitorium) |
-|  | Rammed by a car rented to [Somdet](Somdet) | Savannah, GA |
+|  | [Rammed](Somdet-4-November-1934) by a car rented to [Somdet](Somdet) | Savannah, GA |
 | 6 November 1934 | Travel to New York | NY, NY |
 |  | Investigate [Janet Winston-Rogers](Janet%20Winston%20Rogers) and [Somdet](Somdet) | NY, NY |
 | 7 November 1934 | Travel to Los Angeles | Los Angeles, CA |
