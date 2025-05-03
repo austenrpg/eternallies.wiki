@@ -1,0 +1,1 @@
+A De la Luz record played continuously during the orgy at [Trammel](Ssmson-Trammel)'s [house](Trammels-House). Another copy was found in an upstairs room.
