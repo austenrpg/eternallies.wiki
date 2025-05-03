@@ -1,0 +1,1 @@
+A flat piece of stone, roughly square, decorated with a glyph of a lidded eye. It has rough corners as though it had been ripped off from something. This appears to be an Aksum Empire warding symbol, matching one of the [warding synmbols](Warding-Symbols) found at the [Joy Grove Sanitarium](Joy-Grove-Sanitarium).
