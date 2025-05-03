@@ -1,0 +1,1 @@
+A partygoer who was stopped by [Robert](Robert) and [Michael](Michael) when leaving [Trammel](Samson-Trammel)'s [house](Trammels-House) after a party. He sold them some [nectar](Nectar) and arranged to take Michael to a party.
