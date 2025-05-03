@@ -1,3 +1,5 @@
+## Infiltration of [Trammel](Samson-Trammel)'s [house](Trammels-House) - 16 November 1934
+
 On 16 November 1934, the investigators infiltrated [Trammel](Samson-Trammel)'s [house](Trammels-House).
 
 [Robert](Robert) and [Michael](M<ichael) pick up [Lee Dempson](Lee-Dempson) and go to the house. [Willian][(William), [Sergei](Sergei) and [Ralph](Ralph) wait outside for one of the others to let them in.
