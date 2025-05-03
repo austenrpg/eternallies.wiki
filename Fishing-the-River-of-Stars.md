@@ -8,6 +8,7 @@ Fishing the River of Stars is reputedly a first-hand account of the rise of the 
 
 Zhang Sixun is said to have been served by a council of “thrice-mouthed advisors”, each of whom was said to “speak with three tongues” and to “balance the words of one hand against the other”. The strangely cryptic and disturbingly inhuman descriptions of these advisors are echoed eerily in a description of the inner (or secret) gardens of Emperor Taizu, where the author reputedly saw flocks of blue-green hummingbirds, their “feathers flecked with gold and with lipped mouths gaping upon their hovering backs”.
 
+Read by [Michael](Michael) and [Mikhail](Mikhail).
 There are also suggestions that the ingenious armillary sphere of Zhang Sixun’s astronomical clock tower, which employed liquid mercury in its escapement mechanism, was only the “precursor” or “broken model” of the true clock tower which was “hidden by the Emperor”. This “true tower” was reputedly powered by
 “reddened mercury”.
 
