@@ -24,7 +24,7 @@
 | [Police Report 1924 Massacre](Police%20Report%201924%20Massacre) | LAPD Archive | Detective's report on the murders at the August 1924 summoning |
 | [Rift of the Maw](Rift-of-the-Maw) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
 | [Safety Deposit Box Key](Safety%20Deposit%20Box%20Key) | [Henslowe Estate](Henslowe%20Estate) | Key no 431 for a safety dewposit box at the First Bank of Long Beach |
-| [Trammel's Testament] | [Trammel](Samson-Trammel)'s [house](Trammels-House) | Trammel's testament |
+| [Trammel's Testament] | [Trammel](Samson-Trammel)'s [house](Trammels-House) | "Testament of the Dripping Mouthes' Emanates" by [Trammel](Samson-Trammel) |
 | [Unaussprechlichen Kulten](Unaussprechlichen-Kulten) (Unspeakable Cults) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
 | [Walker Letter](Walker-Letter) | Pizner's Office | A letter from [Captain Walker](Captain-Walker) to [Jack Pizner](Jack-Pizner) with instructions on how to deal with the investigators |
 | [Water Damage Stains](Water%20Damage%20Stains) | [High Branch Manor](High%20Branch%20Manor) | Unusual water stains that appeared on the walls |
