@@ -8,5 +8,5 @@ Trammel continues the work of Echavarria and holds parties at the address, also 
 
 | Date| Description |
 | ----------- | ----------- |
-| [14 November 1934](19341410-Trammels-House) | Initial surveillance |
+| [14 November 1934](Trammels-House-14-November-1934) | Initial surveillance |
 
