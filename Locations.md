@@ -12,4 +12,4 @@
         * The [First Bank of Long Beach](First%20Bank%20of%20Long%20Beach), where [Henslowe](Douglas20Henslowe) stored his noters in a safety deposit box.
         * The [Holland house](Holland-House), previously owned by [Echavarria](Ramon-Echavarria).
         * The [Long Beach warehouse](Long-Beach-Warehouse) where [Henslowe](Douglas20Henslowe)'s safety deposit box was ultimately found.
-        * [Trammel's House](Trammels-House) where Trammel lives, holds parties and distributes [Nectar](Nectar).
+        * [Trammel](Samson-Trammel)'s [House](Trammels-House) where Trammel lives, holds parties and distributes [Nectar](Nectar).
