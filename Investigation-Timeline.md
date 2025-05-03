@@ -3,10 +3,10 @@
 | 31 October 1934 | [Initial meeting](Floyd-Bennett-Airfield-31-October-1934) with [Janet Winston-Rogers](Janet-Winston-Rogers) | [Floyd Bennett Airfield](Floyd-Bennett-Field) |
 | 2 November 1934 | [Visited](High-Branch-Manor-1-November-1934) [Walter Winston](Walter-Winston)'s [old home](High-Branch-Manor) | [High Branch Manor](High-Branch-Manor) |
 |  | Travel to Savannah, GA | Savannah, GA |
-| 3 November 1934 | Visited [Henslowe](Douglas-Henslowe) | [Joy Grove Sanitorium](Joy-Grove-Sanitorium) |
+| 3 November 1934 | [Visited](Joy-grove-Sanitorium-3-November-1934) [Henslowe](Douglas-Henslowe) | [Joy Grove Sanitorium](Joy-Grove-Sanitorium) |
 |  | Visited library for research | Savannah, GA |
 |  | Visited [Henslowe](Douglas-Henslowe)'s estate | [Henslowe Estate](Henslowe-Estate) |
-| 4 November 1934 | Visited [Job](Edgar%20Job) | [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) |
+| 4 November 1934 | [Visited](Joy-grove-Sanitorium-4-November-1934) [Job](Edgar-Job) | [Joy Grove Sanitorium](Joy-Grove-Sanitorium) |
 |  | Rammed by a car rented to [Somdet](Somdet) | Savannah, GA |
 | 6 November 1934 | Travel to New York | NY, NY |
 |  | Investigate [Janet Winston-Rogers](Janet%20Winston%20Rogers) and [Somdet](Somdet) | NY, NY |
@@ -30,7 +30,7 @@
 | | Visit to LAPD to investigate Walker et al | NY, NY |
 | | Meeting with [Buchwald](Abraham-Buchwald), the cult accountant | NY, NY |
 | 12 November 1934 | Visit to [UCLA](UCLA) |
-| 13 Novemmber 1934 | Visit to [UCLA](UCLA) Library |
+| 13 November 1934 | Visit to [UCLA](UCLA) Library |
 | 14 November 1934 | [Initial surveillance](Trammels-House-14-November-1934) of [Trammel](Samson-Trammel)'s [house](Trammels-House) |
 | 15 November 1934 | [Further surveillance](Trammels-House-15-November-1934) of [Trammel](Samson-Trammel)'s [house](Trammels-House) |
 | 16 November 1934 | [Infiltration](Trammels-House-16-November-1934) of [Trammel](Samson-Trammel)'s [house](Trammels-House) |
