@@ -29,4 +29,9 @@
 | | Visit to [Magnificent Villa Auction Services](Magnificent-Villa-Auction-Services) to try and locate [Echavarria](Ramon-Echavarria)'s books | NY, NY |
 | | Visit to LAPD to investigate Walker et al | NY, NY |
 | | Meeting with [Buchwald](Abraham-Buchwald), the cult accountant | NY, NY |
+| 12 November 1934 | Visit to [UCLA](UCLA) |
+| 13 Novemmber 1934 | Visit to [UCLA](UCLA) Library |
+| 14 November 1934 | Initial surveillance of [Trammel](Samson-Trammel)'s [house](Trammels-House) |
+| 15 November 1934 | Further surveillance of [Trammel](Samson-Trammel)'s [house](Trammels-House) |
+| 16 November 1934 | Infiltration of [Trammel](Samson-Trammel)'s [house](Trammels-House) |
 
