@@ -1,3 +1,5 @@
+## Further surveillance of [Trammel](Samson-Trammel)'s [house](Trammels-House) - 15 November 1934
+
 The investigators visited [Trammel](Samson-Trammel)'s [house](Trammels-House) on 15 November 1934.
 
 In the morning they attempted to follow a car belonging to one of the Mexicans from the house, but they lost it.
