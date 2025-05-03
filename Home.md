@@ -22,4 +22,8 @@ Welcome to the Eternal Lies wiki!
 
 [Session Logs](Session%20Logs)
 
+---
+
 Updated to: Current session
+To do: finish converting location notes to events
+       add character timelines
