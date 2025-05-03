@@ -1,3 +1,5 @@
+## Initial surveillance of [Trammel]Samson-Trammel)'s [house](Trammels-House) - 14 November 1934
+
 The investigators visited [Trammel's House](Trammels-House) on 14 November 1934 to conduct initial surveillance.
 
 After an initial drive around the area, they observed the property from a vantage point using binoculars. They noticed:
