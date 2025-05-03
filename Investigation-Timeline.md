@@ -1,11 +1,11 @@
 | Date | Description | Location |
 | ----------- | ----------- | ----------- |
-| 31 October 1934 | [Initial meeting](Floyd-Bennett-Airfield-31-October-1934) with [Janet Winston-Rogers](Janet%20Winston%20Rogers) | [Floyd Bennett Airfield](Floyd%20Bennett%20Field) |
-| 2 November 1934 | Visited Walter Winston's old home | [High Branch Manor](High%20Branch%20Manor) |
+| 31 October 1934 | [Initial meeting](Floyd-Bennett-Airfield-31-October-1934) with [Janet Winston-Rogers](Janet-Winston-Rogers) | [Floyd Bennett Airfield](Floyd-Bennett-Field) |
+| 2 November 1934 | [Visited](High-Branch-Manor-1-November-1934) [Walter Winston](Walter-Winston)'s [old home](High-Branch-Manor) | [High Branch Manor](High-Branch-Manor) |
 |  | Travel to Savannah, GA | Savannah, GA |
-| 3 November 1934 | Visited [Henslowe](Douglas%20Henslowe) | [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) |
+| 3 November 1934 | Visited [Henslowe](Douglas-Henslowe) | [Joy Grove Sanitorium](Joy-Grove-Sanitorium) |
 |  | Visited library for research | Savannah, GA |
-|  | Visited [Henslowe](Douglas%20Henslowe)'s estate | [Henslowe Estate](Henslowe%20Estate) |
+|  | Visited [Henslowe](Douglas-Henslowe)'s estate | [Henslowe Estate](Henslowe-Estate) |
 | 4 November 1934 | Visited [Job](Edgar%20Job) | [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) |
 |  | Rammed by a car rented to [Somdet](Somdet) | Savannah, GA |
 | 6 November 1934 | Travel to New York | NY, NY |
