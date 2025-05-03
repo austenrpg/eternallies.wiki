@@ -15,6 +15,10 @@ There have been no visitors and no mail to the house.
 
 [Arthur Jenkins](Arthur%20Jenkins) was the butler for Walter until he was dismissed prior to Walter's death.
 
-While the house is not humid, some of the walls of the house unexpectedly host [water damnage stains](Water%20Damage%20Stains).
+While the house is not humid, some of the walls of the house unexpectedly host [water damage stains](Water-Damage-Stains).
 
-The investigator's visited on 1 November 1934 but found nothing of interest apart from the water damage stains.
+## Investigator Visits
+
+| Date | Description |
+| -------- | -------- | 
+| 1 November 1934 | [Initial visit](High-Branch-Manor-1-November-1934) by investigators |
