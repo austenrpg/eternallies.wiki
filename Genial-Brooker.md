@@ -1,1 +1,1 @@
-The gardener at the property next to [Trammel's house](Trammels-House). He told the investigators about Trammel bringing the [mouth stone[(Mouth-Stone) to life.
+The gardener at the property next to [Trammel's house](Trammels-House). He told the investigators about Trammel bringing the [mouth stone](Mouth-Stone) to life.
