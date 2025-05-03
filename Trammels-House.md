@@ -1,6 +1,12 @@
+## Overview
+
+A large house in Pasadena owned by [Samson Trammel](Samson-Trammel) who lives there with [Captain Walker](Captain-Walker).
+
+Trammel continues the work of Echavarria and holds parties at the address, also selling [nectar](Nectar) from there.
+
 ## Investigator Visits
 
 | Date| Description |
 | ----------- | ----------- |
-| 14 November 1934 | Initial surveillance |
+| [14 November 1934](19341410-Trammels-House) | Initial surveillance |
 
