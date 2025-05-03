@@ -22,4 +22,4 @@ Welcome to the Eternal Lies wiki!
 
 [Session Logs](Session%20Logs)
 
-Updated to: End of session 11
+Updated to: Current session
