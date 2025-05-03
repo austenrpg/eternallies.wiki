@@ -1,0 +1,1 @@
+A huge mouth found on the wall of [Trammel](Samson-Trammel)'s [house](Trammels-House) in the orgy room. It joins in the sex with its multiple elongated tongues. It produces [nectar](Nectar) which the guards collect in buckets and bottle.
