@@ -1,4 +1,4 @@
-## Initial meeting with [Janet Winston-Rodgers](Janet-Winston-Rodgers) - 31 October 1934
+## Initial meeting with [Janet Winston-Rogers](Janet-Winston-Rogers) - 31 October 1934
 
 [Janet Winston-Rogers](Janet%20Winston-Rogers) summoned the investigators to a meeting at this private airfield on 31st October 1934. Each investigator received a bespoke [invitation letter](https://github.com/user-attachments/files/18468950/Letter.of.Inquiry.-.William.Doherty-1.pdf).
 
