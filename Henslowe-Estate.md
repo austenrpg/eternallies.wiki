@@ -4,7 +4,7 @@ The family estate of [Douglas Henslowe](Douglas%20Henslowe).
 
 He moved back here briefly for a few months between March 1933 and February 1934.
 
-The investigators visited at the request of Henslowe, retrieving [his notebook](Henslowes-Notebook), a stone, [a letter addressed to](Henslowe-Stash-Letter) Winston and the [Henslowe accounts](Henslowe-Accounts).
+The investigators visited at the request of Henslowe, retrieving [his notebook](Henslowes-Notebook), a [stone](Henslowe-Stone), [a letter addressed to](Henslowe-Stash-Letter) Winston and the [Henslowe accounts](Henslowe-Accounts).
 
 ## Investigator Visits
 
