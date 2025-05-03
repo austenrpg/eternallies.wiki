@@ -21,3 +21,5 @@ Welcome to the Eternal Lies wiki!
 ---
 
 [Session Logs](Session%20Logs)
+
+Updated to: Morning, 14 Nivemnber 1934 (session 10)
