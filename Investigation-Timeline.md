@@ -5,7 +5,7 @@
 |  | Travel to Savannah, GA | Savannah, GA |
 | 3 November 1934 | [Visited](Joy-grove-Sanitorium-3-November-1934) [Henslowe](Douglas-Henslowe) | [Joy Grove Sanitorium](Joy-Grove-Sanitorium) |
 |  | Visited library for research | Savannah, GA |
-|  | Visited [Henslowe](Douglas-Henslowe)'s estate | [Henslowe Estate](Henslowe-Estate) |
+|  | [Visited](Henslowe-Estate-3-November-1934) [Henslowe](Douglas-Henslowe)'s estate | [Henslowe Estate](Henslowe-Estate) |
 | 4 November 1934 | [Visited](Joy-grove-Sanitorium-4-November-1934) [Job](Edgar-Job) | [Joy Grove Sanitorium](Joy-Grove-Sanitorium) |
 |  | Rammed by a car rented to [Somdet](Somdet) | Savannah, GA |
 | 6 November 1934 | Travel to New York | NY, NY |
