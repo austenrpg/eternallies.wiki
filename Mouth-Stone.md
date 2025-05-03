@@ -1,1 +1,3 @@
 A stone from the garden of [Trammel's house](Trammels-House). [Trammel](Samson-Trammel) emerged naked from the house one night and masturbated, ejaculating onto a rock. The next night, the rock had formed a mouth and was spitting and hissing. [Genial Brooker](Genial-Brooker) dropped a [holy cross](Holy-Cross) into the mouth, rendering it dead.
+
+The petrified mouth was later cracked open and the wooden cross was retrieved from it.
