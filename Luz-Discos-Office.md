@@ -12,4 +12,4 @@ The others shoot the lock and enter the office. They find some paperwork:
 * An [invoice](Estudio-Del-Manana-Invoice) from [Estudio del Manana](Estudio-Del-Manana) for extra recording time
 * A [shipping record](Lowman-Shipping-Record) for a batch of albums sent to [Daniel Lowman](Daniel-Lowman) in Bangkok
 
-On leaving, they subdue the [stalker](Brooks-PI) and take him to their apartment for questioning.
+On leaving, they subdue the [stalker](Gonghi-Del-Toro) and take him to their apartment for questioning.
