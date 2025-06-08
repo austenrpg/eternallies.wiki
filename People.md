@@ -3,17 +3,21 @@
 | Name | Description | Location |
 | ----------- | ----------- | ----------- |
 | [Acuna, Bartolo](Bartolo-Acuna) | A professor researching the [Liar From Beyond](Liar-From-Beyond) | Madrid, Spain |
+| [Alcatraz, Elena](Elena-Alcatraz) | Organizer of music at [La Paz](La-Paz) | Mexico City, Mexico |
 | [Ayers, George](George%20Ayers) | A member of Echavarria's cult who introduced Job to the group | LA, USA |
 | [Brooker, Genial](Genial-Brooker) | Gardener at the property next to [Trammel's house](Trammels-House) | LA, USA |
 | [Brooks, Jonathan](Jonathan-Brooks) | The head of the Mexican branch of the cult | Mexico City, Mexico |
 | [Buchwald, Abraham](Abraham-Buchwald) | The accountant for the cult | LA, USA |
 | [Burnish, Samantha](Samantha-Burnish) | Administrator at UCLA | LA, USA |
 | [Cabrera, Detective](Detective%20Cabrera) | LAPD officer. Contact provided to [Mikhail](Mikhail) from his network | LA, USA |
+| [Campos, Hernando](Hernando-Campos) | Membr of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
 | [Clarendon, Olivia](Olivia%20Clarendon) | Associate of [Robert](Robert), actress, attended a cult party | LA, USA |
 | [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Cortez, Victor](Victor-Cortez) | The manager of [Estudio del Manana](Estudio-Del-Manana) | Mexico City, Mexico |
 | [Currothers, John](John%20Currothers) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | GA, USA |
 | [David, Ronald](Ronald%20Davis) | Construction worker working on Echavarria's old farmland | LA, USA |
+| [de la Luz, Leticia](Leticia-De-La-Luz) | The singer on the [de la Luz records](De-La-Luz-Record) | Mexico City, Mexico |
+| [de Leon, Pedro](Pedro-De-Leon) | Membr of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
 | [Del Toro, Gonchi](Gonchi-Del-Toro) | A private investigator hired by [Brooks, Jonathan](Jonathan-Brooks) | Mexico City, Mexico |
 | [Echavarria, Ramon](Ramon%20Echavarria) | Leader of the cult that summoned Gol-goroth | LA, USA |
 | [Hampton, Nurse Bethany](Bethany%20Hampton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
@@ -22,12 +26,14 @@
 | [Hickering, Francis](Francis%20Hickering) | Author of "Communion Rites of Victorian Death Cults" | Unknown |
 | [Jenkins, Arthur](Arthur%20Jenkins) | Butler to Walter Winston | MA, USA |
 | [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
+| [Juarez, Hector](Hector-Juarez) | Membr of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
 | [Kearns, Frank](Frank%20Kearns) | Pilot to the Winston family | NY, USA |
 | [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
 | [Konovalov, Kirill](Kirill-Konovalov) | Head thug for [Brooks](Jonathan-Brooks) | Mexico City, Mexico |
 | [Kriss, Detective Walter](Walter%20Kriss) | The investigator of the August 1924 massacre | LA, USA |
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Lowman, Daniel](Daniel-Lowman) | Ordered a batch of [De La Luz records](De-La-Luz-Record) | Bangkok, Thailand |
+| [Luna, Javier](Javier-Luna) | Leader of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
 | [MacDunn, Professor Hamish](Hamish-MacDunn) | Departmental head at UCLA | USA |
 | [MacFeegle, Sargent](Sargent%20MacFeegle) | Clerk at the LAPD. Helped procure the records of the summoning murders | LA, USA |
 | [Novo, Jorge](Jorge-Novo) | The owner of [Novo records](Novo-Records) | Mexico City, Mexico |
@@ -51,6 +57,7 @@
 
 | Name | Description | Location |
 | ----------- | ----------- | ----------- |
+| [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | House band at [La Paz](La-Paz), played on the [de la Luz records](https://github.com/austenrpg/eternallies/wiki/De-La-Luz-Record) | Mexico City, Mexico |
 | [Magnificent Villa Auction Services](Magnificent-Villa-Auction-Services) | Took possession of much of Echavarria's estate. Also address shared by Buchwald | LA, USA |
 | [Sunnyside State Development](Sunnyside-State-Development) | The current owners of [Echavarria's farmland](Echavarrias-Farmland) | LA, USA |
 | [UCLA](UCLA) | The University of California, Los Angeles | LA, USA |
