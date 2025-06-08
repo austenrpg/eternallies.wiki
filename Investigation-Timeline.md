@@ -34,4 +34,17 @@
 | 14 November 1934 | [Initial surveillance](Trammels-House-14-November-1934) of [Trammel](Samson-Trammel)'s [house](Trammels-House) |
 | 15 November 1934 | [Further surveillance](Trammels-House-15-November-1934) of [Trammel](Samson-Trammel)'s [house](Trammels-House) |
 | 16 November 1934 | [Infiltration](Trammels-House-16-November-1934) of [Trammel](Samson-Trammel)'s [house](Trammels-House) |
-
+| | [Mikhail](Mikhail) gives the list of distributors from [Trammel's Testament](Trammels-Testament) to [Lt Cabrera](Detective-Cabrera) and brings him up to speed |
+| | Meet with [Miguel](Miguel) and discuss plans to deal with Trammel - arson/assassination |
+| 17 November 1934 | The team flies to New York |
+| | [Trammel](Samson-Trammel)'s [house](Trammels-House) is burnt and collapses due to the fire. Walker escapes but is killed by hitmen when returning to the property. 3 people dead (probably servants), 10 cars outside the property |
+| 18 November 1934 | Visit to [Janet](Janet-Winston-Rogers) to report their progress |
+| | Reading [Trammel](Samson-Trammel)'s books and R&R |
+| 22 November 1934 | The team flies to Mexico City |
+| | Visit the [postal office](Postal-Office) to get information on "[JB](Jonathan-Brooks)" |
+| | Visit the [office of Luz Discos](Luz-Discos-Office) |
+| | Visit [La Paz](La-Paz) |
+| | Break into the [office of Luz Discos](Luz-Discos-Office) |
+| | Question the PI hired by [Brooks](Jonathan-Brooks) |
+| 22 November 1934 | Visit [Brooks](Jonathan-Brooks) [penthouse] |
+| | Visit the hall of records |
