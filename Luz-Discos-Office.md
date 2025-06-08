@@ -1,4 +1,4 @@
-The organization owned by [Jonathan brooks](Jonathan-Brooks) that produced the [record](De-La-Luz-Record) played at [Trammel](Samson-Trammel)'s parties.
+The organization owned by [Jonathan Brooks](Jonathan-Brooks) that produced the [record](De-La-Luz-Record) played at [Trammel](Samson-Trammel)'s parties.
 
 The investigators visited twice on 22 November 1934.
 
