@@ -6,7 +6,6 @@
 | [Ayers, George](George%20Ayers) | A member of Echavarria's cult who introduced Job to the group | LA, USA |
 | [Brooker, Genial](Genial-Brooker) | Gardener at the property next to [Trammel's house](Trammels-House) | LA, USA |
 | [Brooks, Jonathan](Jonathan-Brooks) | The head of the Mexican branch of the cult | Mexico City, Mexico |
-| [Brooks' PI](Brooks-PI) | A private investigator hired by [Brooks, Jonathan](Jonathan-Brooks) | Mexico City, Mexico |
 | [Buchwald, Abraham](Abraham-Buchwald) | The accountant for the cult | LA, USA |
 | [Burnish, Samantha](Samantha-Burnish) | Administrator at UCLA | LA, USA |
 | [Cabrera, Detective](Detective%20Cabrera) | LAPD officer. Contact provided to [Mikhail](Mikhail) from his network | LA, USA |
@@ -14,6 +13,7 @@
 | [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Currothers, John](John%20Currothers) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | GA, USA |
 | [David, Ronald](Ronald%20Davis) | Construction worker working on Echavarria's old farmland | LA, USA |
+| [Del Toro, Gonchi](Gonchi-Del-Toro) | A private investigator hired by [Brooks, Jonathan](Jonathan-Brooks) | Mexico City, Mexico |
 | [Echavarria, Ramon](Ramon%20Echavarria) | Leader of the cult that summoned Gol-goroth | LA, USA |
 | [Hampton, Nurse Bethany](Bethany%20Hampton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
 | [Henslowe, Douglas](Douglas%20Henslowe) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
