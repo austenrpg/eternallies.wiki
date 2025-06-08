@@ -45,6 +45,6 @@
 | | Visit the [office of Luz Discos](Luz-Discos-Office) | Mexico City, Mexico |
 | | Visit [La Paz](La-Paz) | Mexico City, Mexico |
 | | Break into the [office of Luz Discos](Luz-Discos-Office) | Mexico City, Mexico |
-| | Question the [PI](Brooks-PI) hired by [Brooks](Jonathan-Brooks) | Mexico City, Mexico |
+| | Question the [PI](Gonchi-Del-Toro) hired by [Brooks](Jonathan-Brooks) | Mexico City, Mexico |
 | 23 November 1934 | Visit [Brooks](Jonathan-Brooks) [penthouse](Brooks-Penthouse) | Mexico City, Mexico |
 | | Visit the hall of records | Mexico City, Mexico |
