@@ -11,6 +11,7 @@
 | [Cabrera, Detective](Detective%20Cabrera) | LAPD officer. Contact provided to [Mikhail](Mikhail) from his network | LA, USA |
 | [Clarendon, Olivia](Olivia%20Clarendon) | Associate of [Robert](Robert), actress, attended a cult party | LA, USA |
 | [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
+| [Cortez, Victor](Victor-Cortez) | The manager of [Estudio del Manana](Estudio-Del-Manana) | Mexico City, Mexico |
 | [Currothers, John](John%20Currothers) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | GA, USA |
 | [David, Ronald](Ronald%20Davis) | Construction worker working on Echavarria's old farmland | LA, USA |
 | [Del Toro, Gonchi](Gonchi-Del-Toro) | A private investigator hired by [Brooks, Jonathan](Jonathan-Brooks) | Mexico City, Mexico |
@@ -21,6 +22,7 @@
 | [Hickering, Francis](Francis%20Hickering) | Author of "Communion Rites of Victorian Death Cults" | Unknown |
 | [Jenkins, Arthur](Arthur%20Jenkins) | Butler to Walter Winston | MA, USA |
 | [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
+| [Novo, Jorge](Jorge-Novo) | The owner of [Novo records](Novo-Records) | Mexico City, Mexico |
 | [Kearns, Frank](Frank%20Kearns) | Pilot to the Winston family | NY, USA |
 | [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
 | [Kriss, Detective Walter](Walter%20Kriss) | The investigator of the August 1924 massacre | LA, USA |
