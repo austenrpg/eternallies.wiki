@@ -13,3 +13,12 @@
         * The [Holland house](Holland-House), previously owned by [Echavarria](Ramon-Echavarria).
         * The [Long Beach warehouse](Long-Beach-Warehouse) where [Henslowe](Douglas20Henslowe)'s safety deposit box was ultimately found.
         * [Trammel](Samson-Trammel)'s [House](Trammels-House) where Trammel lives, holds parties and distributes [Nectar](Nectar).
+* Mexico
+    * Mexico City
+        * [Brook's Penthouse](Brooks-Penthouse)
+        * [Estudio del Manana](Estudio-Del-Manana)
+        * [Luz Discos Office](Luz-Discos-Office)
+        * [La Paz](La-Paz)
+        * [Postal Office](Postal-Office)
+        * [Record Manufacturing Facility](Record-Manufacturing-Facility)
+        * [Victor Cortez's House](Victor-Cortezs-House)
