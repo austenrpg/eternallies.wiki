@@ -24,6 +24,7 @@
 | [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
 | [Kearns, Frank](Frank%20Kearns) | Pilot to the Winston family | NY, USA |
 | [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
+| [Konovalov, Kirill](Kirill-Konovalov) | Head thug for [Brooks](Jonathan-Brooks) | Mexico City, Mexico |
 | [Kriss, Detective Walter](Walter%20Kriss) | The investigator of the August 1924 massacre | LA, USA |
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Lowman, Daniel](Daniel-Lowman) | Ordered a batch of [De La Luz records](De-La-Luz-Record) | Bangkok, Thailand |
