@@ -1,0 +1,1 @@
+A Russian thug hired by [Jonathan brooks](Jonathan-Brooks) for security.
