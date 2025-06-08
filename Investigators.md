@@ -1,6 +1,7 @@
 * [Det. Mikhail V. Kovalchuk](Mikhail)
 * [Nolan Walsh](Nolan)
 * [Michael Drake](Michael)
+* [Miguel](Miguel)
 * [Robert Scott](Robert)
 * [Ralph Haas](Ralph)
 * [Sergei](Sergei)
