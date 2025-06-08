@@ -46,5 +46,5 @@
 | | Visit [La Paz](La-Paz) |
 | | Break into the [office of Luz Discos](Luz-Discos-Office) |
 | | Question the [PI](Brooks-PI) hired by [Brooks](Jonathan-Brooks) |
-| 22 November 1934 | Visit [Brooks](Jonathan-Brooks) [penthouse](Brooks-Penthouse) |
+| 23 November 1934 | Visit [Brooks](Jonathan-Brooks) [penthouse](Brooks-Penthouse) |
 | | Visit the hall of records |
