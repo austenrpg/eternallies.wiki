@@ -22,7 +22,6 @@
 | [Hickering, Francis](Francis%20Hickering) | Author of "Communion Rites of Victorian Death Cults" | Unknown |
 | [Jenkins, Arthur](Arthur%20Jenkins) | Butler to Walter Winston | MA, USA |
 | [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
-| [Novo, Jorge](Jorge-Novo) | The owner of [Novo records](Novo-Records) | Mexico City, Mexico |
 | [Kearns, Frank](Frank%20Kearns) | Pilot to the Winston family | NY, USA |
 | [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
 | [Kriss, Detective Walter](Walter%20Kriss) | The investigator of the August 1924 massacre | LA, USA |
@@ -30,6 +29,7 @@
 | [Lowman, Daniel](Daniel-Lowman) | Ordered a batch of [De La Luz records](De-La-Luz-Record) | Bangkok, Thailand |
 | [MacDunn, Professor Hamish](Hamish-MacDunn) | Departmental head at UCLA | USA |
 | [MacFeegle, Sargent](Sargent%20MacFeegle) | Clerk at the LAPD. Helped procure the records of the summoning murders | LA, USA |
+| [Novo, Jorge](Jorge-Novo) | The owner of [Novo records](Novo-Records) | Mexico City, Mexico |
 | [Page, Phillis](Phillis%20Page) | Registered at same address of Frank Ayers | LA, USA |
 | [Pizner, Jack](Jack-Pizner) | Private eye, hired to tail the investigators | LA, USA |
 | [Roman, Dr Mike](Mike-Roman) | Lecturer at UCLA | LA, USA |
