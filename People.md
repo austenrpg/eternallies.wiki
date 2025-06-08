@@ -24,6 +24,7 @@
 | [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
 | [Kriss, Detective Walter](Walter%20Kriss) | The investigator of the August 1924 massacre | LA, USA |
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
+| [Lowman, Daniel](Daniel-Lowman) | Ordered a batch of [De La Luz records](De-La-Luz-Record) | Bangkok, Thailand |
 | [MacDunn, Professor Hamish](Hamish-MacDunn) | Departmental head at UCLA | USA |
 | [MacFeegle, Sargent](Sargent%20MacFeegle) | Clerk at the LAPD. Helped procure the records of the summoning murders | LA, USA |
 | [Page, Phillis](Phillis%20Page) | Registered at same address of Frank Ayers | LA, USA |
