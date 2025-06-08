@@ -6,6 +6,18 @@ On the first visit, they discovered the office is closed, potentially abandoned.
 
 The investigators returned later that night to break into the office. They spot a suspicious car, which drives off when approached. [Nolan] and [Mikhail] discreetly follow it. It takes a circuitous route around the block before arriving back at the same street they spotted it.
 
-The others shoot the lock and enter the office. There is paperwork inside relating to [a recording studio](Estudio-Del-Manyana) and a record manufacturer. Other paperwork shows they shipped a batch of their first(?) album to [Daniel Lowman](Daniel-Lowman) in Bangkok.
+The others shoot the lock and enter the office. They find some paperwork:
+
+* A quote from [Novo Records](Novo-Records) for prodection of albums
+
+[Prop - Album Quotes from Jorge Novo.pdf](https://github.com/user-attachments/files/20645078/Prop.-.Album.Quotes.from.Jorge.Novo.pdf)
+
+* An invoice from [Estudio del Manana](Estudio-Del-Manana) for extra recording time
+
+[Prop - Invoice from Estudio del Manana.pdf](https://github.com/user-attachments/files/20645079/Prop.-.Invoice.from.Estudio.del.Manana.pdf)
+
+* A shipping record for a batch of albums sent to [Daniel Lowman](Daniel-Lowman) in Bangkok
+
+[Prop - Bangkok Shipping Record.pdf](https://github.com/user-attachments/files/20645080/Prop.-.Bangkok.Shipping.Record.pdf)
 
 On leaving, they subdue the [stalker](Brooks-PI) and take him to their apartment for questioning.
