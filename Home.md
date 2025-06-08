@@ -24,6 +24,7 @@ Welcome to the Eternal Lies wiki!
 
 ---
 
-Updated to: Current session
+Updated to: Session 15
+
 To do: finish converting location notes to events
        add character timelines
