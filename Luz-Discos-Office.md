@@ -8,7 +8,7 @@ The investigators returned later that night to break into the office. They spot 
 
 The others shoot the lock and enter the office. They find some paperwork:
 
-* A quote from [Novo Records](Novo-Records) for prodection of albums
+* A quote from [Novo Records](Novo-Records) for production of albums
 
 [Prop - Album Quotes from Jorge Novo.pdf](https://github.com/user-attachments/files/20645078/Prop.-.Album.Quotes.from.Jorge.Novo.pdf)
 
