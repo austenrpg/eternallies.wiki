@@ -1,0 +1,1 @@
+A facility for manufacturing records owned by [Novo Records](Novo-Records). It was burnt to the ground around the 7th November.
