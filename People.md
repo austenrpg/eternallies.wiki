@@ -10,14 +10,14 @@
 | [Buchwald, Abraham](Abraham-Buchwald) | The accountant for the cult | LA, USA |
 | [Burnish, Samantha](Samantha-Burnish) | Administrator at UCLA | LA, USA |
 | [Cabrera, Detective](Detective%20Cabrera) | LAPD officer. Contact provided to [Mikhail](Mikhail) from his network | LA, USA |
-| [Campos, Hernando](Hernando-Campos) | Membr of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
+| [Campos, Hernando](Hernando-Campos) | Member of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
 | [Clarendon, Olivia](Olivia%20Clarendon) | Associate of [Robert](Robert), actress, attended a cult party | LA, USA |
 | [Clark, Katherine](Katherine%20Clark) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
 | [Cortez, Victor](Victor-Cortez) | The manager of [Estudio del Manana](Estudio-Del-Manana) | Mexico City, Mexico |
 | [Currothers, John](John%20Currothers) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | GA, USA |
 | [David, Ronald](Ronald%20Davis) | Construction worker working on Echavarria's old farmland | LA, USA |
 | [de la Luz, Leticia](Leticia-De-La-Luz) | The singer on the [de la Luz records](De-La-Luz-Record) | Mexico City, Mexico |
-| [de Leon, Pedro](Pedro-De-Leon) | Membr of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
+| [de Leon, Pedro](Pedro-De-Leon) | Member of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
 | [Del Toro, Gonchi](Gonchi-Del-Toro) | A private investigator hired by [Brooks, Jonathan](Jonathan-Brooks) | Mexico City, Mexico |
 | [Echavarria, Ramon](Ramon%20Echavarria) | Leader of the cult that summoned Gol-goroth | LA, USA |
 | [Hampton, Nurse Bethany](Bethany%20Hampton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
@@ -26,7 +26,7 @@
 | [Hickering, Francis](Francis%20Hickering) | Author of "Communion Rites of Victorian Death Cults" | Unknown |
 | [Jenkins, Arthur](Arthur%20Jenkins) | Butler to Walter Winston | MA, USA |
 | [Job, Edgar](Edgar%20Job) | Inmate at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
-| [Juarez, Hector](Hector-Juarez) | Membr of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
+| [Juarez, Hector](Hector-Juarez) | Member of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
 | [Kearns, Frank](Frank%20Kearns) | Pilot to the Winston family | NY, USA |
 | [Keaton, Doctor Jonathan](Jonathan%20Keaton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
 | [Konovalov, Kirill](Kirill-Konovalov) | Head thug for [Brooks](Jonathan-Brooks) | Mexico City, Mexico |
