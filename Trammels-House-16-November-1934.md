@@ -15,3 +15,23 @@ Michael manages to leave and investigate the house. He finds all doors locked ex
 Meanwhile, the others break in through the conservatory and search the study, finding Echavarria's books from the auction. They steal the most relevant ones as well as [Tremmel's testament](Tremmels-Testament). They meet with Michael and take the record from him.
 
 Michael returns and collects Michael before leaving.
+
+The books taken were:
+
+[Adrift in a Storm-Tossed Sky](Adrift-in-a-Storm-Tossed-Sky)
+[Azathoth and Other Horrors](Azathoth-and-Other-Horrors)
+[The Broken Ouroborus of Ahtu](The-Broken-Ouroborus-of-Ahtu)
+[Children of the Night and Nahua Legends](Children-of-the-Night-and-Nahua-Legends)
+[Collected Sermons of the Float’d Tongue](Collected-Sermons-of-the-Floatd-Tongue)
+[The Cradle in the Ocean](The-Cradle-in-the-Ocean)
+[Fragments of Bal-Sagoth](Fragments-of-Bal-Sagoth)
+[The Gaze of Azathoth](The-Gaze-of-Azathoth)
+[Geheimes Mysterium von Asien](Geheimes-Mysterium-von-Asien)
+[The Last of the First: The Ends of Occult Dynasties](The-Last-of-the-First-The-Ends-of-Occult-Dynasties)
+[Lights in My Eyes: Wisdom and Lunacy in the 20th Century](Lights-in-My-Eyes-Wisdom-and-Lunacy-in-the-20th-Century)
+[Lights in Their Eyes: Wisdom and Lunacy 1840 to 1899](Lights-in-Their-Eyes-Wisdom-and-Lunacy-1840-to-1899)
+[Princes of the Darkest Hours](Princes-of-the-Darkest-Hours)
+[Seeds of Forbidden Fruit](Seeds-of-Forbidden-Fruit)
+[Seven Masks](Seven-Masks)
+[The Temple of Furtea-Nya](The-Temple-of-Furtea-Nya)
+[The Womb of the Black Stone](The-Womb-of-the-Black-Stone)
