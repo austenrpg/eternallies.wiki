@@ -1,0 +1,1 @@
+The manager of [Estudio del Manana](Estudio-Del-Manana). His business and home address were being surveilled by [Gonchi del Toro](Gonchi-Del-Toro) on behalf of [Jonathan Brooks](Jonathan-Brooks).
