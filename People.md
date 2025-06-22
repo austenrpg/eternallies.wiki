@@ -32,6 +32,7 @@
 | [Konovalov, Kirill](Kirill-Konovalov) | Head thug for [Brooks](Jonathan-Brooks) | Mexico City, Mexico |
 | [Kriss, Detective Walter](Walter%20Kriss) | The investigator of the August 1924 massacre | LA, USA |
 | [Kullman, FC](FC%20Kullman) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
+| [Lopez, Rosario Maria "Charito"](Leticia-De-La-Luz) | Original name of [Leticia de la Luz](Leticia-De-La-Luz) | Mexico City, Mexico |
 | [Lowman, Daniel](Daniel-Lowman) | Ordered a batch of [De La Luz records](De-La-Luz-Record) | Bangkok, Thailand |
 | [Luna, Javier](Javier-Luna) | Leader of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
 | [MacDunn, Professor Hamish](Hamish-MacDunn) | Departmental head at UCLA | USA |
