@@ -33,7 +33,7 @@
 | [Lights in Their Eyes: Wisdom and Lunacy 1840 to 1899](Lights-in-Their-Eyes-Wisdom-and-Lunacy-1840-to-1899) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [Lot 18](Lot-18) | UCLA | A collection of [Echavarria](Ramon-Echavarria)'s books bought by UCLA on behalf of [Ayers](George-Ayers) |
 | [Major Mouth](Major-Mouth) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | A huge mouth on the wall, producing nectar and participating in the orgy |
-| [Maw of the Mouth is in the Devouring Mountain, The](The-Maw-of-the-Mouth-is-in-the-Devouring-Mountain) | A mural above an altar in [Brook's Penthouse](Brooks-Penthouse) |
+| [The Maw of the Mouth is in the Devouring Mountain](The-Maw-of-the-Mouth-is-in-the-Devouring-Mountain) | A mural above an altar in [Brook's Penthouse](Brooks-Penthouse) |
 | [Mouth Stone](Mouth-Stone) | [Trammel's house](Trammels-House) | A stone that formed a mouth after being ejaculated on by [Trammel](Samson-Trammel) | 
 | [Police Report 1924 Massacre](Police%20Report%201924%20Massacre) | LAPD Archive | Detective's report on the murders at the August 1924 summoning |
 | [Princes of the Darkest Hours](Princes-of-the-Darkest-Hours) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
