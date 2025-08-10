@@ -21,6 +21,7 @@
 | [Fishing the River of Stars](Fishing-the-River-of-Stars) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
 | [Fragments of Bal-Sagoth](Fragments-of-Bal-Sagoth) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [The Gaze of Azathoth](The-Gaze-of-Azathoth) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
+| [Gazer's Perspective, The](The-Gazers-Perspective) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | A painting in Trammel's study |
 | [Geheimes Mysterium von Asien](Geheimes-Mysterium-von-Asien) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [Henslowe accounts](Henslowe%20Accounts) | [Henslowe Estate](Henslowe%20Estate) | The accounts of the Henslowe Estate |
 | [Henslowe letters](Henslowe%20Letters) | [High Branch Manor](High%20Branch%20Manor) | Strange letters from [Henslowe](Douglas%20Henslowe) to [Walter Winston](Walter%20Winston) |
