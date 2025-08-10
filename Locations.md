@@ -21,7 +21,7 @@
         * [La Paz](La-Paz)
         * [Postal Office](Postal-Office)
         * [Record Manufacturing Facility](Record-Manufacturing-Facility)
-        * [Victor Cortez's House](Victor-Cortezs-House)
+        * [Victor Cortez's House](Cortez-House)
     * Meridia
         * ????
 * ????
