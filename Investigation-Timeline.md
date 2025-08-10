@@ -48,3 +48,6 @@
 | | Question the [PI](Gonchi-Del-Toro) hired by [Brooks](Jonathan-Brooks) | Mexico City, Mexico |
 | 23 November 1934 | Visit [Brooks](Jonathan-Brooks) [penthouse](Brooks-Penthouse) | Mexico City, Mexico |
 | | Visit the [hall of records](Mexico-City-Hall-Of-Records) | Mexico City, Mexico |
+| | Visit [Estudio del Manana](Estudio-Del-Manana) | Mexico City, Mexico |
+| | Visit [record manufacturing facility](Record-Manufacturing-Facility) | Mexico City, Mexico |
+| | Visit [Cortez's](Victor-Cortez) [house](Cortez-House) | Mexico City, Mexico |
