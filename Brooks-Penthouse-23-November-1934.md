@@ -12,6 +12,6 @@ There is also a desk with letters from [Dominguez](Sancho-Dominguez-Letter-To-Br
 
 There is a bookcase containing some of the [Echavarria](Ramon-Echavarria) collection, [Children of the Night and Nahua Legends](Children-of-the-Night-and-Nahua-Legends) and [The Womb of the Black Stone](The-Womb-of-the-Black-Stone).
 
-A photo with Dominguez October '34 written on the back.
+A [photo](Dominguez-Photo-Brooks-Apartment) with [Dominguez](Sancho-Dominguez) October '34 written on the back.
 
 They completed their search and went outside onto the patio. A swarm of birds descended and attacked them. They escaped into the building and fled out the front, managing to drive away before the attackers could reach them.
