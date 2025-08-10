@@ -1,4 +1,4 @@
-"Jonathan,
+"[Jonathan](Jonathan-Brooks),
 
 We were finally able to sort out the money you had wired and are now able to
 begin making meaningful preparations for our expedition into the interior. I am
