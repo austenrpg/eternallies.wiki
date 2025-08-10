@@ -1,1 +1,1 @@
-What is on the back of the new poster in [Brooks' apartment](Brooks-Penthouse)?
+s
