@@ -17,7 +17,7 @@
 | [Currothers, John](John%20Currothers) | Groundskeeper at the [Henslowe Estate](Henslowe%20Estate) | GA, USA |
 | [David, Ronald](Ronald%20Davis) | Construction worker working on Echavarria's old farmland | LA, USA |
 | [de la Luz, Leticia](Leticia-De-La-Luz) | The singer on the [de la Luz records](De-La-Luz-Record) | Mexico City, Mexico |
-| [de la Vega, Francisco](Francisco-De-La-Vega) | Mentioned in [Dominguez](Sancho-Dominguez} [letter](Dominguez-Letter-To-Brooks) to [Brooks](Jonathan-Brooks) | Meridia, Mexico |
+| [de la Vega, Francisco](Francisco-De-La-Vega) | Mentioned in [Dominguez](Sancho-Dominguez)'s [letter](Dominguez-Letter-To-Brooks) to [Brooks](Jonathan-Brooks) | Meridia, Mexico |
 | [de Leon, Pedro](Pedro-De-Leon) | Member of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
 | [Del Toro, Gonchi](Gonchi-Del-Toro) | A private investigator hired by [Brooks, Jonathan](Jonathan-Brooks) | Mexico City, Mexico |
 | [Dominguez, Sancho](Sancho-Dominguez) | Wrote a letter to [Brooks](Jonathan-Brooks) from Meridia about an expedition | Mexico City, Mexico |
