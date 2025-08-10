@@ -14,6 +14,7 @@
 | [Cult party photographs](Cult-Party-Photographs) | [Henslowe](Douglas-Henslowe)'s safety deposit box | Photos from the cult sex parties |
 | [Cults of the Aksumite Empire](Cults-of-the-Aksumite-Empire) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
 | [De la Luz record](De-La-Luz-Record) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | A record played continuously during the orgy |
+| [Dominguez Photo](Dominguez-Photo-Brooks-Apartment) | [Brooks'](Jonathan-Brooks) [penthouse](Brooks-penthouse) | A photo found in Brooks' penthouse |
 | [Fishing the River of Stars](Fishing-the-River-of-Stars) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
 | [Fragments of Bal-Sagoth](Fragments-of-Bal-Sagoth) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [The Gaze of Azathoth](The-Gaze-of-Azathoth) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
