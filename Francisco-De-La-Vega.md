@@ -1,1 +1,1 @@
-Mentioned in [Dominguez](Sancho-Dominguez} [letter](Dominguez-Letter-To-Brooks) to [Brooks](Jonathan-Brooks)
+Mentioned in [Dominguez](Sancho-Dominguez)'s [letter](Dominguez-Letter-To-Brooks) to [Brooks](Jonathan-Brooks)
