@@ -36,6 +36,8 @@
 | [The Maw of the Mouth is in the Devouring Mountain](The-Maw-of-the-Mouth-is-in-the-Devouring-Mountain) | [Brook's Penthouse](Brooks-Penthouse) | A mural above an altar in [Brook's Penthouse](Brooks-Penthouse) |
 | [Mouth Stone](Mouth-Stone) | [Trammel's house](Trammels-House) | A stone that formed a mouth after being ejaculated on by [Trammel](Samson-Trammel) | 
 | [Musica de la Luz](Musica-De-La-Luz) | | The upcoming album from [Leticia de la Luz](Leticia-De-La-Luz) |
+| [Musica de la Luz Poster](Musica-De-La-Luz-Poster) | [Brook's Penthouse](Brooks-Penthouse) | A poster for 
+the upcoming album from [Leticia de la Luz](Leticia-De-La-Luz) |
 | [Police Report 1924 Massacre](Police%20Report%201924%20Massacre) | LAPD Archive | Detective's report on the murders at the August 1924 summoning |
 | [Princes of the Darkest Hours](Princes-of-the-Darkest-Hours) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [Rift of the Maw](Rift-of-the-Maw) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
