@@ -3,7 +3,7 @@ The investigators visited on 23 November 1934. They convince the concierge that 
 They search the apartment and find a hidden room with an altar. On it are:
 
 * a [De La Luz record](De-La-Luz-Record)
-* A [poster](Musica-De-La-Luz-Poster) for the upcoming album [Musica-De-La-Luz] with writing on the back.
+* A [poster](Musica-De-La-Luz-Poster) for the upcoming album [Musica de la Luz](Musica-De-La-Luz) with writing on the back.
 * Some [nectar](Nectar)
 * Some half-melted candles
 * A mural sits above, labelled "[The Maw of the Mouth is in the Devouring Mountain](The-Maw-of-the-Mouth-is-in-the-Devouring-Mountain)"
