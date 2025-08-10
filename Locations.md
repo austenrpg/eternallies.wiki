@@ -26,5 +26,5 @@
     * Meridia
         * ????
 * Unknown
-        * [Ko Kruk Island](Ko-Kruk-Island)
-        * [Golxumal](Golxumal)
+    * [Ko Kruk Island](Ko-Kruk-Island)
+    * [Golxumal](Golxumal)
