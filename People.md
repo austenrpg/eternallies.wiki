@@ -44,6 +44,7 @@
 | [Roman, Dr Mike](Mike-Roman) | Lecturer at UCLA | LA, USA |
 | [Rogers, Horatio](Horatio%20Rogers) | [Janet Winston-Rogers](Janet%20Winston%20Rogers)'s former husband. Deceased. | NY, USA |
 | [Siamese Woman, Unknown](Unknown-Siamese-Woman) | A member of [Echavarria](Ramon-Echavarria)'s inner circle | LA, USA |
+| [Sirikhan, Savitree](Savitree-Sirikhan) | A member of [Echavarria](Ramon-Echavarria)'s inner circle | ???? |
 | [Somdet](Somdet) | Siamese passport holders. Involved in the automative attack on the investigators | GA?, USA |
 | [Spencer, Robert](Robert%20Spencer) | Employee of [Magnificent Villa Auction Services](Magnificent-Villa-Auction-Services) | LA, USA |
 | [Spend, Richard](Richard%20Spend) | Actor. Associate of [Clarendon, Olivia](Olivia%20Clarendon). Deceased. | LA, USA |
