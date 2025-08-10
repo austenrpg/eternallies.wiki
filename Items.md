@@ -13,6 +13,8 @@
 | [Cult accounts](Cult-Accounts) | [Henslowe](Douglas-Henslowe)'s safety deposit box | The accounts of the cult of Gol-Goroth |
 | [Cult party photographs](Cult-Party-Photographs) | [Henslowe](Douglas-Henslowe)'s safety deposit box | Photos from the cult sex parties |
 | [Cults of the Aksumite Empire](Cults-of-the-Aksumite-Empire) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
+| [De La Luz poem](De-La-Luz-Poem) | [Leticia de la Luz](Leticia-De-La-Luz)'s [house](Leticia-De-La-Luz-House) | A poem dedicated to her by [Brooks](Jonathan-Brooks) |
+| [De La Luz photos](De-La-Luz-Photos) | [Leticia de la Luz](Leticia-De-La-Luz)'s [house](Leticia-De-La-Luz-House) | Defaced photos of Leticia |
 | [De la Luz record](De-La-Luz-Record) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | A record played continuously during the orgy |
 | [Dominguez Photo](Dominguez-Photo-Brooks-Apartment) | [Brooks'](Jonathan-Brooks) [penthouse](Brooks-penthouse) | A photo found in Brooks' penthouse |
 | [Fishing the River of Stars](Fishing-the-River-of-Stars) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
