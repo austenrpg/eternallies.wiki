@@ -25,6 +25,6 @@
         * [Victor Cortez's House](Cortez-House)
     * Meridia
         * ????
-* ????
-    * ????
+* Unknown
         * [Ko Kruk Island](Ko-Kruk-Island)
+        * [Golxumal](Golxumal)
