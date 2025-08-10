@@ -10,6 +10,7 @@
 | [Children of the Night and Nahua Legends](Children-of-the-Night-and-Nahua-Legends) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [Collected Sermons of the Float’d Tongue](Collected-Sermons-of-the-Floatd-Tongue) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [The Cradle in the Ocean](The-Cradle-in-the-Ocean) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
+| [Create Gate spell](Creage-Gate-Spell) | [Brooks' Penthouse](Brooks-Penthouse) | A spell from the mural |
 | [Cult accounts](Cult-Accounts) | [Henslowe](Douglas-Henslowe)'s safety deposit box | The accounts of the cult of Gol-Goroth |
 | [Cult party photographs](Cult-Party-Photographs) | [Henslowe](Douglas-Henslowe)'s safety deposit box | Photos from the cult sex parties |
 | [Cults of the Aksumite Empire](Cults-of-the-Aksumite-Empire) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
