@@ -15,6 +15,6 @@ If all goes well, this will be my last letter before we depart. I will send a ru
 back to Merida as soon as the sight has been found to telegram you with the news.
 You will not hear from me again until then.
 
-Sancho Dominguez"
+[Sancho Dominguez](Sancho-Dominguez)"
 
 [Prop - Letter from Merida.pdf](https://github.com/user-attachments/files/21706051/Prop.-.Letter.from.Merida.pdf)
