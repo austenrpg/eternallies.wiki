@@ -4,4 +4,4 @@ A penthouse owned by [Jonathan Brooks](Jonathan-Brooks).
 
 | Date | Description |
 | -------- | -------- |
-| [23 November 1934](Brooks-Penthouse-3-November-1934) | Visit to the (empty) penthouse |
+| [23 November 1934](Brooks-Penthouse-23-November-1934) | Visit to the (empty) penthouse |
