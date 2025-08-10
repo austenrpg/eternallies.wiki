@@ -1,0 +1,1 @@
+The fabled paradise of [Gol-Goroth](Gol-Goroth).
