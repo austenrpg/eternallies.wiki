@@ -51,6 +51,7 @@
 | | Visit [Estudio del Manana](Estudio-Del-Manana) | Mexico City, Mexico |
 | | Visit [record manufacturing facility](Record-Manufacturing-Facility) | Mexico City, Mexico |
 | | Visit [Cortez's](Victor-Cortez) [house](Cortez-House) | Mexico City, Mexico |
-| 23 November 1934 | Visit [Leticia](Leticia-De-La-Luz)'s [house](Leticia-De-La-Luz-House) | Mexico City, Mexico |
+| 24 November 1934 | Visit [Leticia](Leticia-De-La-Luz)'s [house](Leticia-De-La-Luz-House) | Mexico City, Mexico |
 | | Visit the library | Mexico City, Mexico |
 | | Visit [La Paz](La-Paz) | Mexico City, Mexico |
+| 25 November 1934 | Visit [Brooks](Jonathan-Brooks)' [hacienda](Brooks-Hacienda) | Mexico City, Mexico |
