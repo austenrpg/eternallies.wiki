@@ -1,6 +1,6 @@
 The group went to [Victor Cortez](Victor-Cortez)'s house on 23 November 1934. 
 
-It is in a nice suburban area, lots of families outside having bbqs eetc. Many say hello to him.
+It is in a nice suburban area, lots of families outside having bbqs etc. Many say hello to him.
 
 There is no sign of a breakin and no one in the backyard.
 
