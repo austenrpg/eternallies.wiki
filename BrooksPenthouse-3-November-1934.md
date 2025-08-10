@@ -8,7 +8,7 @@ They search the apartment and find a hidden room with an altar. On it are:
 * Some half-melted candles
 * A mural sits above, labelled "[The Maw of the Mouth is in the Devouring Mountain](The-Maw-of-the-Mouth-is-in-the-Devouring-Mountain)"
 
-There is also a desk with letters from [Dominguez](Sancho-Dominguez-Letter-To-Brooks), [SS]() and an [unfinished letter]() to [Trammel](Samson-Trammel) from [Brooks](Jonathan-Brooks).
+There is also a desk with letters from [Dominguez](Sancho-Dominguez-Letter-To-Brooks), [SS](Savitree-Sirikhan-Letter-To-Brooks) and an [unfinished letter](Brooks-Letter-To-Trammel) to [Trammel](Samson-Trammel) from [Brooks](Jonathan-Brooks).
 
 There is a bookcase containing some of the [Echavarria](Ramon-Echavarria) collection, [Children of the Night and Nahua Legends](Children-of-the-Night-and-Nahua-Legends) and [The Womb of the Black Stone](The-Womb-of-the-Black-Stone).
 
