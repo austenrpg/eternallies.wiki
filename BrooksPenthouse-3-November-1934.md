@@ -1,0 +1,15 @@
+The investigators visited on 23 November 1934. They convince the concierge that they are there to help Brooks by clearing his name in an ongoing drugs investigation. He allows them to view the apartment under his supervision.
+
+They search the apartment and find a hidden room with an altar. On it are:
+
+* a [De La Luz record](De-La-Luz-Record)
+* A poster for the upcoming album. On the back something is written?
+* Some [nectar](Nectar)
+* Some half-melted candles
+* A mural sits above, labelled "[The Maw of the Mouth is in the Devouring Mountain](The-Maw-of-the-Mouth-is-in-the-Devouring-Mountain)"
+
+There is also a desk with letters from [Dominguez](Sancho-Dominguez-Letter-To-Brooks), [SS]() and an [unfinished letter]() to [Trammel](Samson-Trammel) from [Brooks](Jonathan-Brooks).
+
+There is a bookcase containing some of the [Echavarria](Ramon-Echavarria) collection, [Children of the Night and Nahua Legends](Children-of-the-Night-and-Nahua-Legends) and [The Womb of the Black Stone](The-Womb-of-the-Black-Stone).
+
+A photo with Dominguez October '34 written on the back.
