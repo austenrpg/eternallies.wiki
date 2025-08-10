@@ -22,3 +22,8 @@
         * [Postal Office](Postal-Office)
         * [Record Manufacturing Facility](Record-Manufacturing-Facility)
         * [Victor Cortez's House](Victor-Cortezs-House)
+    * Meridia
+        * ????
+* ????
+    * ????
+        * [Ko Kruk Island](Ko-Kruk-Island)
