@@ -15,6 +15,7 @@
         * [Trammel](Samson-Trammel)'s [House](Trammels-House) where Trammel lives, holds parties and distributes [Nectar](Nectar).
 * Mexico
     * Mexico City
+        * [Brooks' Hacienda](Brooks-Hacienda)
         * [Brooks' Penthouse](Brooks-Penthouse)
         * [Estudio del Manana](Estudio-Del-Manana)
         * [Leticia de la Luz](Leticia-De-La-Luz)'s [house](Leticia-De-La-Luz-House)
