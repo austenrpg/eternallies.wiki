@@ -1,5 +1,3 @@
-Welcome to the Eternal Lies wiki!
-
 [Locations](Locations)
 
 [People](People)
