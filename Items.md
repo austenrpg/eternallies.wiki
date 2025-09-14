@@ -18,6 +18,7 @@
 | [De La Luz photos](De-La-Luz-Photos) | [Leticia de la Luz](Leticia-De-La-Luz)'s [house](Leticia-De-La-Luz-House) | Defaced photos of Leticia |
 | [De la Luz record](De-La-Luz-Record) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | A record played continuously during the orgy |
 | [Dominguez Photo](Dominguez-Photo-Brooks-Apartment) | [Brooks'](Jonathan-Brooks) [penthouse](Brooks-penthouse) | A photo found in Brooks' penthouse |
+| [Dominguez letter to Brooks](Sancho-Dominguez-Letter-To-Brooks) | [Brooks'](Jonathan-Brooks) [penthouse](Brooks-penthouse) | A letter found in Brooks' penthouse |
 | [Fishing the River of Stars](Fishing-the-River-of-Stars) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
 | [Fragments of Bal-Sagoth](Fragments-of-Bal-Sagoth) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [The Gaze of Azathoth](The-Gaze-of-Azathoth) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
