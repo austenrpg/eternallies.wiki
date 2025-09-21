@@ -51,6 +51,7 @@ the upcoming album from [Leticia de la Luz](Leticia-De-La-Luz) |
 | [Princes of the Darkest Hours](Princes-of-the-Darkest-Hours) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [Rift of the Maw](Rift-of-the-Maw) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
 | [Safety Deposit Box Key](Safety%20Deposit%20Box%20Key) | [Henslowe Estate](Henslowe%20Estate) | Key no 431 for a safety dewposit box at the First Bank of Long Beach |
+| [Screed of the Pyramid of Blood](Screed-of-the-Pyramind-of-Blood) | Given by [Konovalov](Kirill-Konovalov) | A screed about Chichen Xoxul |
 | [Seeds of Forbidden Fruit](Seeds-of-Forbidden-Fruit) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [Seven Masks](Seven-Masks) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [The Temple of Furtea-Nya](The-Temple-of-Furtea-Nya)
