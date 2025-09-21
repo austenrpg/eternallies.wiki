@@ -21,7 +21,7 @@
 | [de Leon, Pedro](Pedro-De-Leon) | Member of the band [Javier Luna y sus Tontos Sonriendo](Javier-Luna-y-sus-Tontos-Sonriendo) | Mexico City, Mexico |
 | [Del Toro, Gonchi](Gonchi-Del-Toro) | A private investigator hired by [Brooks, Jonathan](Jonathan-Brooks) | Mexico City, Mexico |
 | [Delgado, Daniel](Daniel-Delgado) | A student hired to assist the team | Mexico City, Mexico |
-| [Dominguez, Sancho](Sancho-Dominguez) | Wrote a letter to [Brooks](Jonathan-Brooks) from Meridia about an expedition | Mexico City, Mexico |
+| [Dominguez, Sancho](Sancho-Dominguez) | Led an expedition to [Chichen Xoxul](Chichen Xoxul) on behalf of [Brooks](Jonathan-Brooks) | Mexico City, Mexico |
 | [Echavarria, Ramon](Ramon%20Echavarria) | Leader of the cult that summoned Gol-goroth | LA, USA |
 | [Hampton, Nurse Bethany](Bethany%20Hampton) | Works at the [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | GA, USA |
 | [Henslowe, Douglas](Douglas%20Henslowe) | Former member of [Walter Winston's](Walter%20Winston) [detective group](Winstons%20Detectives) | USA |
