@@ -12,7 +12,7 @@ During the orgy, a "[De la Luz](De-La-Luz)" record plays continuously.
 
 Michael manages to leave and investigate the house. He finds all doors locked except the room to Trammel's study and another room on the second floor. He finds another copy of the record and a key for the study.
 
-Meanwhile, the others break in through the conservatory and search the study, finding Echavarria's books from the auction. They steal the most relevant ones as well as [Tremmel's testament](Tremmels-Testament). They meet with Michael and take the record from him.
+Meanwhile, the others break in through the conservatory and search the study, finding Echavarria's books from the auction. They steal the most relevant ones as well as [Trammel's testament](Trammels-Testament). They meet with Michael and take the record from him.
 
 Michael returns and collects Robert before leaving.
 
