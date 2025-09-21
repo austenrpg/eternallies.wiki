@@ -19,3 +19,7 @@
 | [17](Session-17-Log) | 22 June 2025 | 23 November 1934 |
 | [18](Session-18-Log) | 29 June 2025 | 24 November 1934 |
 | [19](Session-19-Log) | 3 August 2025 | 25 November 1934 |
+| [20](Session-20-Log) | 10 August 2025 | 26 November 1934 |
+| [21](Session-21-Log) | 17 August 2025 | 27 November 1934 |
+| [22](Session-22-Log) | 24 August 2025 | 29 November 1934 |
+| [23](Session-23-Log) | 14 September 2025 | 3 December 1934 |
