@@ -25,7 +25,7 @@
         * [Record Manufacturing Facility](Record-Manufacturing-Facility)
         * [Victor Cortez's House](Cortez-House)
     * Meridia
-        * [Chichen-Xoxul](Chichen Xoxul)
+        * [Chichen Xoxul](Chichen-Xoxul)
 * Unknown
     * [Ko Kruk Island](Ko-Kruk-Island)
     * [Golxumal](Golxumal)
