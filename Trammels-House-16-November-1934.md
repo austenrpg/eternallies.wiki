@@ -14,7 +14,7 @@ Michael manages to leave and investigate the house. He finds all doors locked ex
 
 Meanwhile, the others break in through the conservatory and search the study, finding Echavarria's books from the auction. They steal the most relevant ones as well as [Tremmel's testament](Tremmels-Testament). They meet with Michael and take the record from him.
 
-Michael returns and collects Michael before leaving.
+Michael returns and collects Robert before leaving.
 
 The books taken were:
 * [Adrift in a Storm-Tossed Sky](Adrift-in-a-Storm-Tossed-Sky)
