@@ -55,3 +55,5 @@
 | | Visit the library | Mexico City, Mexico |
 | | Visit [La Paz](La-Paz) | Mexico City, Mexico |
 | 25 November 1934 | Visit [Brooks](Jonathan-Brooks)' [hacienda](Brooks-Hacienda) | Mexico City, Mexico |
+| 30 November 1934 | [Expedition to Chichen Xoxul](Chichen-Xoxul-Expedition) | Chichen Xoxul, Mexico |
+| 3rd January 1935 | Arrive back in Merida | Merida, Mexico |
