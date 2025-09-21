@@ -60,5 +60,11 @@
 | | The team listen to the [de la Luz tracks](De-La-Luz-Tracks) |
 | | Visit to [La Paz](La-Paz). Recruit [Elena](Elena-Alcatraz) and [Konovalov](Kirill-Konovalov) for the expedition |
 | | Visit to the library for research. Find 3 books on Chichen Xoxul - [Into the Yukatan Peninsula](nto-the-Yukatan-Peninsula), [A Survey of Satan](A-Survey-of-Satan) and the [Diary of Francisco de la Belalcazar](Diary-of-Francisco-de-la-Belalcazar) |
-| 30 November 1934 | [Expedition to Chichen Xoxul](Chichen-Xoxul-Expedition) | Chichen Xoxul, Mexico |
+| 27 November 1934 | Travel to Merida. Meet Robert. |
+| | Send telegram to [de la Vega](Francisco-De-La-Vega). Invited for dinner the next day.
+| | Shopping and research |
+| 28 November 1934 | Dinner with [de la Vega](Francisco-De-La-Vega) |
+| 29 November 1934 | Interview 3 potential guides. [Rick Luke](Rick-Luke) is hired. |
+|  | [Expedition to Chichen Xoxul](Chichen-Xoxul-Expedition) | Chichen Xoxul, Mexico |
 | 3rd January 1935 | Arrive back in Merida | Merida, Mexico |
+
