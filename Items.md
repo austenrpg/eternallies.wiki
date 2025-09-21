@@ -1,5 +1,6 @@
 | Name | Location | Description |
 | -------- | -------- | -------- |
+| [A Survey of Satan](A-Survey-of-Satan) | Library, Mexico City | Book referencing [Chichen Xoxul](Chichen-Xoxul) |
 | [Acuna Translation](Acuna-Translation) | Madrid | A translation of a rare lore book by [Bartolo Acuna](Bartolo-Acuna) |
 | [Adrift in a Storm-Tossed Sky](Adrift-in-a-Storm-Tossed-Sky) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
 | [Ayers' belongings](Ayers-Belongings) | UCLA | The effects of Geroge Ayers left at the university |
@@ -17,6 +18,7 @@
 | [De La Luz poem](De-La-Luz-Poem) | [Leticia de la Luz](Leticia-De-La-Luz)'s [house](Leticia-De-La-Luz-House) | A poem dedicated to her by [Brooks](Jonathan-Brooks) |
 | [De La Luz photos](De-La-Luz-Photos) | [Leticia de la Luz](Leticia-De-La-Luz)'s [house](Leticia-De-La-Luz-House) | Defaced photos of Leticia |
 | [De la Luz record](De-La-Luz-Record) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | A record played continuously during the orgy |
+| [Diary of Francisco de la Belalcazar](Diary-of-Francisco-de-la-Belalcazar) | Library in Mexico City | Book referencing [Chichen Xoxul](Chichen-Xoxul) |
 | [Dominguez Photo](Dominguez-Photo-Brooks-Apartment) | [Brooks'](Jonathan-Brooks) [penthouse](Brooks-penthouse) | A photo found in Brooks' penthouse |
 | [Dominguez letter to Brooks](Sancho-Dominguez-Letter-To-Brooks) | [Brooks'](Jonathan-Brooks) [penthouse](Brooks-penthouse) | A letter found in Brooks' penthouse |
 | [Fishing the River of Stars](Fishing-the-River-of-Stars) | UCLA | One of [Echavarria](Ramon-Echavarria)'s books, bought in [lot 18](Lot-18) |
@@ -32,6 +34,7 @@
 | [Henslowe's stash letter to Winston](Henslowe%20Stash%20Letter) | [Henslowe Estate](Henslowe%20Estate) | A letter from [Henslowe](Douglas%20Henslowe) to [Winston](Walter%20Winston) found in his stash |
 | [Henslowe stone](Henslowe-Stone) | [Henslowe Estate](Henslowe%20Estate) | A stone inscribed with a warding symbol |
 | [Holy Cross](Holy-Cross) | [Trammel's House](Trammels-House) | Used by [Genial Brooker](Genial-Brooker) to kill the [mouth stone](Mouth-Stone) |
+| [Into the Yukatan Peninsula](nto-the-Yukatan-Peninsula) | Library, Mexico City | Book referencing [Chichen Xoxul](Chichen-Xoxul) |
 | [Job medical accounts](Job%20Medical%20Accounts) |  [Joy Grove Sanitorium](Joy%20Grove%20Sanitorium) | Accounts for Job's treatment at the sanitorium |
 | [LA Postcard](LA-Postcard) | [Henslowe](Douglas-Henslowe)'s safety deposit box | A postcard with clues to aliases used in the [cult accounts](Cult-Accounts) |
 | [The Last of the First: The Ends of Occult Dynasties](The-Last-of-the-First-The-Ends-of-Occult-Dynasties) | [Trammel](Samson-Trammel)'s [house](Trammels-House) | One of [Echavarria](Ramon-Echavarria)'s books, bought by [Trammel](Samson-Trammel) |
