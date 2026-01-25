@@ -67,4 +67,11 @@
 | 29 November 1934 | Interview 3 potential guides. [Rick Luke](Rick-Luke) is hired. |
 |  | [Expedition to Chichen Xoxul](Chichen-Xoxul-Expedition) | Chichen Xoxul, Mexico |
 | 3rd January 1935 | Arrive back in Merida | Merida, Mexico |
-
+| 3rd January 1935 | R&R | Merida, Mexico |
+| 9th January 1935 | Arrive back in NY | NY, NY |
+| 9th January 1935 | Meet with [Janet](Janet-Winston-Rogers) | NY, NY |
+| 9th January 1935 | Investigation at Miskatonic | NY, NY |
+| 9th January 1935 | Recruit [Terry](Teerapat-Praphasiriat) to the team | NY, NY |
+| 12th January 1935 | Depart for Bangkok | NY, NY |
+| 22th January 1935 | Arrive at Bangkok | Bangkok, Thailand |
+| 24th January 1935 | [Stakeout of Lowman house](Lowman-House-Stakeout) | Bangkok, Thailand |
