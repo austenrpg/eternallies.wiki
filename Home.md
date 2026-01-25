@@ -22,7 +22,7 @@
 
 ---
 
-Updated to: End of session 23
+Updated to: End of session 25
 
 To do: finish converting location notes to events
        add character timelines
