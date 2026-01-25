@@ -2,7 +2,7 @@ These books of account, maintained by someone named Daniel Lowman, date back to 
 appears very specific bank accounts were established in order to fund a series of international
 travels, mostly based out of Bangkok, for a variable number of men.
 
-1926: Karnak, Egypt
+1926: Karnak, Egypt<br/>
 1926: Jiangxi Province, China
 1927: Hungary
 1927: Tunguska Crater, Siberia, Russia
