@@ -30,7 +30,7 @@ The spell to summon Gol-Goroth is imprinted in the minds of all the investigator
 
 They see images in their mind of mouths consuming the planet from inside, and a large eye - Azathoth that amidst a rain of ash consumes Golxumal and Gol-Goroth.
 
-The investigators find themselves in the observatory, in possession of pendants that depict Gol-Goroth in black stone.
+The investigators find themselves in the observatory, in possession of [pendants](Pendants-of-Gol-Goroth) that depict Gol-Goroth in black stone.
 
 They spend some time going through the rest of Chichen Xoxul and they do not find any trace of their companions.
 
