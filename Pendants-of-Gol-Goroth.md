@@ -1,0 +1,1 @@
+Received by the players after encountering [Gol-Goroth](Gol-Goroth) at [Chichen Xoxul](Chichen-Xoxul). These are boons of Gol-Goroth but their exact capabilities, if any, are unknown at present.
